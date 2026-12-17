@@ -18,8 +18,6 @@
   快思股份有限公司 (Crysalis AI) | *2020.08 – 迄今*
 * **博士後研究員 & 助理研究員 (Postdoctoral Fellow)**  
   東海大學 校務研究中心 (Tunghai University, Institutional Research Center) | *2020.08 – 2022.07*
-* **訪問學者 (Visiting Scholar)**  
-  美國北卡羅來納州立大學 (North Carolina State University, NCSU)
 
 ---
 
