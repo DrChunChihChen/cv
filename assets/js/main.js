@@ -109,28 +109,28 @@ sr.reveal('.tl__item, .area', { interval: 50 });
 
 
 /*SCROLL ABOUT*/
-sr.reveal('.about__img', {delay: 100})
-sr.reveal('.about__subtitle', {delay: 60})
-sr.reveal('.about__profession', {delay: 80})
-sr.reveal('.about__text', {delay: 100})
-sr.reveal('.about__social-icon', {delay: 100, interval: 60})
+sr.reveal('.about__img', {delay: 100});
+sr.reveal('.about__subtitle', {delay: 60});
+sr.reveal('.about__profession', {delay: 80});
+sr.reveal('.about__text', {delay: 100});
+sr.reveal('.about__social-icon', {delay: 100, interval: 60});
 
 /*SCROLL SKILLS*/
-sr.reveal('.skills__subtitle', {})
-sr.reveal('.skills__name', {distance: '12px', interval: 30})
-sr.reveal('.skills__img', {delay: 80})
+sr.reveal('.skills__subtitle', {});
+sr.reveal('.skills__name', {distance: '12px', interval: 30});
+sr.reveal('.skills__img', {delay: 80});
 
 /*SCROLL PORTFOLIO*/
-sr.reveal('.portfolio__img, .portfolio__card, .pf-card', {interval: 80})
+sr.reveal('.portfolio__img, .portfolio__card, .pf-card', {interval: 80});
 
 /*SCROLL CONTACT*/
-sr.reveal('.contact__subtitle', {})
-sr.reveal('.contact__text', {interval: 80})
-sr.reveal('.contact__input', {delay: 80})
-sr.reveal('.contact__button', {delay: 120})
+sr.reveal('.contact__subtitle', {});
+sr.reveal('.contact__text', {interval: 80});
+sr.reveal('.contact__input', {delay: 80});
+sr.reveal('.contact__button', {delay: 120});
 
 /*===== HERO NUMBERS: count up once when visible =====*/
-(() => {
+;(() => {
     const nums = document.querySelectorAll('[data-count]');
     if (!nums.length || !('IntersectionObserver' in window)) return;
     if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
