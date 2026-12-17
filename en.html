@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Chun-Chih Chen · ICMA Lab</title>
+    <meta name="description" content="Dr. Chun-Chih Chen. Research on circular economy, ecological footprint, energy transition and decoupling, plus AI agents and multi-agent systems for smart commerce.">
+    <meta name="author" content="Dr. Chun-Chih Chen">
+    <meta name="keywords" content="Chun-Chih Chen, circular economy, ecological footprint, decoupling, energy economics, AI agents, multi-agent systems">
+
+    <!-- Open Graph / Facebook / LINE -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://drchunchihchen.github.io/cv/en.html">
+    <meta property="og:title" content="Dr. Chun-Chih Chen · ICMA Lab">
+    <meta property="og:description" content="PI of ICMA Lab. Quantitative decision models for environmental economics, smart manufacturing, and AI agents.">
+    <meta property="og:image" content="https://drchunchihchen.github.io/cv/assets/img/icma_poster_editorial_light.png">
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://drchunchihchen.github.io/cv/en.html">
+    <meta name="twitter:title" content="Dr. Chun-Chih Chen · ICMA Lab">
+    <meta name="twitter:description" content="PI of ICMA Lab. Quantitative decision models for environmental economics, smart manufacturing, and AI agents.">
+    <meta name="twitter:image" content="https://drchunchihchen.github.io/cv/assets/img/icma_poster_editorial_light.png">
+
+    <link rel="canonical" href="https://drchunchihchen.github.io/cv/en.html">
+    <link rel="alternate" hreflang="zh-Hant" href="https://drchunchihchen.github.io/cv/">
+    <link rel="alternate" hreflang="en" href="https://drchunchihchen.github.io/cv/en.html">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Chun-Chih Chen",
+  "alternateName": [
+    "陳俊智"   ],
+  "honorificPrefix": "Dr.",
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "National Yang Ming Chiao Tung University (國立陽明交通大學)"
+  },
+  "url": "https://drchunchihchen.github.io/cv/en.html",
+  "knowsAbout": [
+    "Circular economy",
+    "Ecological footprint",
+    "Energy economics",
+    "Decoupling analysis",
+    "AI agents",
+    "Multi-agent systems",
+    "Supply chain management",
+    "Carbon accounting (ISO 14064)"
+  ]
+}
+    </script>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg?v=3">
+    <link rel="alternate icon" href="favicon.ico">
+
+    <!-- ===== CSS ===== -->
+    <link rel="stylesheet" href="assets/css/styles.css?v=10.9">
+
+    <!-- ===== BOX ICONS ===== -->
+    <link href='https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css' rel='stylesheet'>
+
+    <style>
+        .about__roles {
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .about__role-item {
+            font-size: 0.95rem;
+            color: #4a5568;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .about__role-item i {
+            color: var(--first-color);
+            font-size: 1.1rem;
+        }
+
+        .hero__badges {
+            display: flex;
+            gap: 0.6rem;
+            flex-wrap: wrap;
+            margin-top: 1rem;
+        }
+
+        .hero__badge-item {
+            background: rgba(108, 99, 255, 0.1);
+            color: var(--first-color);
+            padding: 0.3rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.3rem;
+        }
+
+        .stat-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 0.85rem;
+            margin: 1.5rem 0;
+        }
+
+        @media (max-width: 992px) {
+            .stat-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        .stat-card {
+            background: #fff;
+            padding: 0.85rem 0.4rem;
+            border-radius: 0.5rem;
+            border: 1px solid #edf2f7;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 84px;
+        }
+
+        .stat-card h3 {
+            color: var(--first-color);
+            font-size: clamp(1rem, 1.25vw, 1.22rem);
+            margin-bottom: 0.25rem;
+            white-space: nowrap !important;
+            word-break: keep-all !important;
+            letter-spacing: -0.02em;
+            line-height: 1.2;
+        }
+
+        .stat-card p {
+            font-size: clamp(0.7rem, 0.82vw, 0.76rem);
+            color: #718096;
+            margin: 0;
+            line-height: 1.35;
+            word-break: break-word;
+            white-space: normal;
+            text-align: center;
+        }
+
+        .partner-badge {
+            background: #ffffff;
+            border: 1px solid #cbd5e1;
+            color: #334155;
+            padding: 0.3rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+            transition: all 0.2s ease;
+        }
+
+        .partner-badge:hover {
+            border-color: var(--first-color);
+            color: var(--first-color);
+            transform: translateY(-1px);
+        }
+
+        /* ===== LAB SHOWCASE CARD ===== */
+        .lab-showcase-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 1.25rem;
+            box-shadow: 0 10px 30px -5px rgba(15, 23, 42, 0.06);
+            overflow: hidden;
+            display: grid;
+            grid-template-columns: 1fr 1.15fr;
+            align-items: center;
+            gap: 2.25rem;
+            padding: 2.25rem;
+        }
+
+        .lab-poster-wrap {
+            position: relative;
+            border-radius: 0.85rem;
+            overflow: hidden;
+            box-shadow: 0 8px 24px -4px rgba(15, 23, 42, 0.12);
+            border: 1px solid #e2e8f0;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: block;
+            text-decoration: none;
+        }
+
+        .lab-poster-wrap:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 16px 36px -6px rgba(15, 23, 42, 0.18);
+        }
+
+        .lab-poster-img {
+            width: 100%;
+            height: auto;
+            display: block;
+            aspect-ratio: 4 / 5;
+            object-fit: cover;
+        }
+
+        .poster-badge-hover {
+            position: absolute;
+            bottom: 12px;
+            right: 12px;
+            background: rgba(15, 23, 42, 0.85);
+            backdrop-filter: blur(8px);
+            color: #ffffff;
+            font-size: 0.75rem;
+            font-weight: 600;
+            padding: 5px 10px;
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            opacity: 0.9;
+        }
+
+        .lab-info-col {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 1.15rem;
+        }
+
+        .lab-meta-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: rgba(37, 99, 235, 0.08);
+            border: 1px solid rgba(37, 99, 235, 0.2);
+            color: #1d4ed8;
+            padding: 0.3rem 0.85rem;
+            border-radius: 20px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            width: fit-content;
+        }
+
+        .lab-headline {
+            font-size: 1.6rem;
+            font-weight: 800;
+            color: #0f172a;
+            line-height: 1.3;
+        }
+
+        .lab-slogan {
+            font-size: 1.12rem;
+            font-weight: 700;
+            color: #2563eb;
+            line-height: 1.45;
+            margin-top: 0.25rem;
+        }
+
+        .lab-desc {
+            color: #475569;
+            font-size: 0.95rem;
+            line-height: 1.65;
+            margin: 0;
+        }
+
+        .lab-compute-bar {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            background: #f0fdf4;
+            border: 1px solid #bbf7d0;
+            padding: 0.65rem 1rem;
+            border-radius: 0.75rem;
+        }
+
+        .compute-icon {
+            font-size: 1.35rem;
+            color: #16a34a;
+            flex-shrink: 0;
+        }
+
+        .compute-text {
+            font-size: 0.88rem;
+            font-weight: 700;
+            color: #15803d;
+        }
+
+        .compute-sub {
+            font-size: 0.76rem;
+            color: #4b5563;
+            display: block;
+        }
+
+        .lab-recruitment-box {
+            background: #fffbeb;
+            border: 1px solid #fef3c7;
+            border-left: 4px solid #f59e0b;
+            padding: 0.85rem 1.1rem;
+            border-radius: 0.6rem;
+            font-size: 0.92rem;
+            color: #92400e;
+            line-height: 1.5;
+        }
+
+        .lab-recruitment-box strong {
+            color: #b45309;
+        }
+
+        .lab-action-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.75rem;
+            margin-top: 0.25rem;
+        }
+
+        .lab-btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: #0f172a;
+            color: #ffffff;
+            padding: 0.65rem 1.3rem;
+            border-radius: 0.65rem;
+            font-size: 0.88rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+
+        .lab-btn-primary:hover {
+            background: #2563eb;
+            color: #ffffff;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 14px rgba(37, 99, 235, 0.3);
+        }
+
+        .lab-btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: #ffffff;
+            color: #334155;
+            border: 1px solid #cbd5e1;
+            padding: 0.65rem 1.15rem;
+            border-radius: 0.65rem;
+            font-size: 0.88rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+
+        .lab-btn-secondary:hover {
+            background: #f8fafc;
+            border-color: #94a3b8;
+            color: #0f172a;
+        }
+
+        @media screen and (max-width: 768px) {
+            .lab-showcase-card {
+                grid-template-columns: 1fr;
+                padding: 1.5rem 1.25rem;
+                gap: 1.5rem;
+            }
+            .lab-headline {
+                font-size: 1.35rem;
+            }
+            .lab-slogan {
+                font-size: 1.02rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <header class="l-header">
+        <div id="scrollProgress" class="scroll-progress-bar"></div>
+        <div class="nav__backdrop" id="nav-backdrop"></div>
+        <nav class="nav bd-grid">
+            <div>
+                <a href="#" class="nav__logo">Chen</a>
+            </div>
+
+            <div class="nav__menu" id="nav-menu">
+                <div class="nav__header-mobile">
+                    <span class="nav__header-title"><i class='bx bx-compass'></i> Menu</span>
+                    <i class='bx bx-x nav__close' id="nav-close"></i>
+                </div>
+
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#research" class="nav__link"><span class="nav__link-content"><i class='bx bx-book-open'></i> Research</span></a></li>
+                    <li class="nav__item"><a href="#laboratory" class="nav__link"><span class="nav__link-content"><i class='bx bx-brain'></i> Lab</span></a></li>
+                    <li class="nav__item"><a href="#business" class="nav__link"><span class="nav__link-content"><i class='bx bx-briefcase'></i> Business</span></a></li>
+                    <li class="nav__item"><a href="#awards" class="nav__link"><span class="nav__link-content"><i class='bx bx-trophy'></i> Awards</span></a></li>
+                    <li class="nav__item"><a href="index.html" class="nav__link nav__lang" lang="zh-Hant" hreflang="zh-Hant"><span class="nav__link-content"><i class='bx bx-globe'></i> 中文</span></a></li>
+                </ul>
+            </div>
+
+            <div class="nav__toggle" id="nav-toggle"><i class='bx bx-menu'></i></div>
+        </nav>
+    </header>
+
+    <main class="l-main">
+        <!--===== HOME =====-->
+        <section class="home" id="home">
+            <div class="home__container bd-grid">
+                <div class="home__data">
+                    <span class="hero__eyebrow">👋 Hi, I'm Chen</span>
+                    <h1 class="hero__title">Dr. Chun-Chih <span class="hero__title-accent">Chen</span></h1>
+                    <p class="hero__tagline">Exploring what <span class="hero__hl">AI</span> can do for business.</p>
+
+                    <div class="hero__stats">
+                        <a href="#research" class="hero__stat hero__stat--purple"><strong data-count="12">12</strong><span>SCI/SSCI papers</span></a>
+                        <a href="#research" class="hero__stat hero__stat--sky"><strong data-count="400" data-suffix="+">400+</strong><span>Citations</span></a>
+                        <a href="#research" class="hero__stat hero__stat--mint"><strong data-count="15" data-suffix="+">15+</strong><span>Research &amp; industry projects</span></a>
+                        <a href="#awards" class="hero__stat hero__stat--sun"><strong data-count="3">3</strong><span>National titles (advisor)</span></a>
+                    </div>
+
+                    <div class="home__buttons">
+                        <a href="index.html" class="home__button home__button--ghost" lang="zh-Hant">中文版</a>
+                    </div>
+                </div>
+
+                <div class="hero__photo hero__photo--chibi">
+                    <img src="assets/img/chibi.svg" alt="Chibi cartoon of Chen in a black turtleneck and jeans" width="280" height="530">
+                    <span class="hero__tag hero__tag--1">🤖 AI Agents</span>
+                    <span class="hero__tag hero__tag--2">🌏 Trade × AI</span>
+                    <span class="hero__tag hero__tag--3">🌱 Net Zero</span>
+                </div>
+            </div>
+        </section>
+
+        <!--===== ABOUT =====-->
+        <section class="about section" id="about">
+            <h2 class="section-title">Profile<small>Dr. Chun-Chih Chen · 陳俊智</small></h2>
+
+            <div class="about__container bd-grid">
+                <div class="about__body">
+                    <h2 class="about__subtitle">Dr. Chun-Chih Chen</h2>
+                    <p class="about__lead">I build quantitative decision models with data and AI for two kinds of problems: environmental and resource economics, and day-to-day business operations.</p>
+
+                    <h3 class="about__h3">Experience</h3>
+                    <ol class="tl">
+                        <li class="tl__item"><span class="tl__date">2024.08 – present</span><span class="tl__what"><strong>PI</strong>, ICMA Lab</span></li>
+                        <li class="tl__item tl__item--sky"><span class="tl__date">2022.12 – 2025.12</span><span class="tl__what"><strong>Supply-chain digital transformation consultant</strong>, Corning Taiwan</span></li>
+                        <li class="tl__item tl__item--sky"><span class="tl__date">2020.08 – present</span><span class="tl__what"><strong>AI consultant</strong> (long-term industry collaboration), <a href="https://impacts.cloud/index.html" target="_blank">CRIS</a></span></li>
+                        <li class="tl__item tl__item--pink"><span class="tl__date">2020.08 – 2022.07</span><span class="tl__what"><strong>Postdoctoral researcher</strong>, Office of Institutional Research, Tunghai University</span></li>
+                        <li class="tl__item tl__item--pink"><span class="tl__date">2020</span><span class="tl__what"><strong>Ph.D. in Management Science</strong>, National Yang Ming Chiao Tung University · Visiting scholar, North Carolina State University (NCSU)</span></li>
+                    </ol>
+
+                    <h3 class="about__h3">Certifications</h3>
+                    <div class="chips"><span class="chip">iPAS AI Application Planner</span><span class="chip">iPAS Net-Zero Carbon Manager</span><span class="chip">ISO 14064-1 Lead Verifier</span></div>
+
+                    <h3 class="about__h3">Industry partners</h3>
+                    <div class="chips"><span class="chip">Corning Taiwan</span><span class="chip">CRIS</span><span class="chip">ITRI</span><span class="chip">Haifeng Machinery</span><span class="chip">Harbor Precision</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!--===== RESEARCH =====-->
+        <section class="section bd-grid" id="research">
+            <h2 class="section-title">Research<small>Two strands, one method: quantitative decision models</small></h2>
+
+            <div class="en-grid">
+                <div class="en-box en-box--green">
+                    <h3>🌱 Environmental &amp; resource economics</h3>
+                    <p>Circular economy, ecological footprint, energy transition, and the decoupling of economic growth from environmental pressure, using panel econometrics and system dynamics. Settings include the EU, the G20, Taiwan, and high-income and nuclear-dependent economies.</p>
+                </div>
+                <div class="en-box en-box--sky">
+                    <h3>🤖 Smart manufacturing &amp; AI agents</h3>
+                    <p>Production scheduling and MRP, cloud-based advanced planning and scheduling, machine learning with genetic algorithms for process optimization, and LLM-based multi-agent systems for business workflows.</p>
+                </div>
+            </div>
+
+            <h3 class="en-h3">Selected publications</h3>
+            <ul class="en-pubs">
+                    <li class="en-pub"><a href="https://doi.org/10.1177/01445987261464226" target="_blank" rel="noopener">Decoupling and dynamic nexus between economic growth, environmental pressure, and energy transition: Evidence from Taiwan</a><span>Chen, C. C.*, &amp; Pao, H. T. (2026). <em>Energy Exploration &amp; Exploitation</em>.</span></li>
+                    <li class="en-pub"><a href="https://doi.org/10.1016/j.ecolind.2024.111809" target="_blank" rel="noopener">Circular economy and ecological footprint: A disaggregated analysis for the EU</a><span>Chen, C. C.*, &amp; Pao, H. T. (2024). <em>Ecological Indicators</em>, 160, 111809.</span></li>
+                    <li class="en-pub"><a href="https://doi.org/10.1016/j.egyr.2024.08.026" target="_blank" rel="noopener">Does the circular economy reduce environmental pressure? A dynamic decoupling analysis using the ecological footprint</a><span>Pao, H. T., &amp; Chen, C. C.* (2024). <em>Energy Reports</em>, 12, 2283–2295.</span></li>
+                    <li class="en-pub"><a href="https://doi.org/10.1016/j.rcim.2020.102088" target="_blank" rel="noopener">Framework and deployment of a cloud-based advanced planning and scheduling system</a><span>Wang, L. C., Chen, C. C., Liu, J. L., &amp; Chu, P. C. (2021). <em>Robotics and Computer-Integrated Manufacturing</em>, 70, 102088.</span></li>
+                    <li class="en-pub"><a href="https://doi.org/10.1016/j.jclepro.2018.09.190" target="_blank" rel="noopener">Decoupling strategies: CO2 emissions, energy resources, and economic growth in the Group of Twenty</a><span>Pao, H. T., &amp; Chen, C. C. (2019). <em>Journal of Cleaner Production</em>, 206, 907–919. Highly cited (205 citations).</span></li>
+            </ul>
+            <p class="en-note">Full list (12 SCI/SSCI papers, conference papers, reviewer service for 8+ journals including <em>Energy</em> and <em>Journal of Cleaner Production</em>): <a href="publications.html">Publications page</a></p>
+
+            <h3 class="en-h3">Current grants (NSTC, Taiwan)</h3>
+            <ul class="en-list">
+                <li><strong>AI agents for Taiwan's manufacturing:</strong> closing the twin deficits of talent and data (PI, 2025.12 – 2026.11)</li>
+                <li><strong>The unequal road to sustainability:</strong> foreign investment and regional economic, energy and environmental trends (PI, 2025.08 – 2026.07)</li>
+                <li>Completed: deep-learning system-dynamics model of circular economy, energy use, environment and growth in the EU (PI, 2022–2023)</li>
+            </ul>
+        </section>
+
+        <!--===== LAB =====-->
+        <section class="section bd-grid" id="laboratory" style="padding-top: 2rem;">
+            <h2 class="section-title">ICMA Lab<small>Intelligent Commerce &amp; Multi-Agent Systems</small></h2>
+
+            <div class="lab2">
+                <div class="lab2__head">
+                    <span class="lab2__hot">🔥 The most token-rich lab in the department</span>
+                    <p class="lab2__slogan">"You bring the idea. We bring the tokens."</p>
+                    <p class="lab2__desc">Multi-agent AI × smart commerce. We train <strong>Trade + AI forward-deployed engineers</strong>.</p>
+                </div>
+
+                <div class="lab2__rule">
+            <figure class="lab2__quote">
+                <blockquote>
+                    <p class="lab2__quote-zh">"Intelligence is practically never the bottleneck to solving impactful problems. The bottleneck is iterated contact with reality."</p>
+                </blockquote>
+                <figcaption>— <a href="https://x.com/fchollet/status/2110377155079385477" target="_blank" rel="noopener">François Chollet</a></figcaption>
+            </figure>
+                    <span class="lab2__rule-tag">Hands-on by design</span>
+                    <p class="lab2__rule-title">Competitions and products, not a written thesis</p>
+                    <div class="lab2__rule-eq" aria-label="Two competitions plus one finished product equals a completed capstone project">
+                        <span class="lab2__rule-item"><strong>2 competitions</strong></span>
+                        <span class="lab2__rule-op" aria-hidden="true">+</span>
+                        <span class="lab2__rule-item"><strong>1 finished product</strong></span>
+                        <span class="lab2__rule-op" aria-hidden="true">=</span>
+                        <span class="lab2__rule-item lab2__rule-item--done"><strong>Capstone done</strong></span>
+                    </div>
+                    <p class="lab2__rule-note">No thick report. Your product goes straight onto your CV.</p>
+                </div>
+
+                <figure class="lab2__video">
+                    <video controls playsinline preload="none" poster="assets/img/icma-lab-promo-poster.jpg">
+                        <source src="assets/video/icma-lab-promo.mp4" type="video/mp4">
+                        <a href="assets/video/icma-lab-promo.mp4">Download the video</a>.
+                    </video>
+                    <figcaption>ICMA Lab in 30 seconds: six cross-border e-commerce agents hand off one order (narration in Chinese)</figcaption>
+                </figure>
+
+                <div class="lab2__tiles">
+                    <div class="lab2__tile lab2__tile--sky"><h4>Multi-agent AI</h4><p>Specialised agents work together on market intelligence, pricing and other compound tasks.</p></div>
+                    <div class="lab2__tile lab2__tile--purple"><h4>Smart commerce decisions</h4><p>Turning sales, market and supply-chain data into decisions a business can act on.</p></div>
+                    <div class="lab2__tile lab2__tile--green"><h4>Workflow automation</h4><p>Connecting routine work with n8n / Make into pipelines that run around the clock.</p></div>
+                </div>
+
+                <div class="lab2__compute">
+                    <span class="lab2__chip">⚡</span>
+                    <div><strong>3 × NVIDIA DGX compute</strong><span>For large multi-agent simulations, LLM fine-tuning and high-frequency business decisions</span></div>
+                </div>
+
+                <div class="lab2__works">
+                    <div class="lab2__works-bar">
+                        <span class="lab2__work-label">🛠️ Lab works</span>
+                        <div class="lab2__tabs" role="tablist" aria-label="Lab works">
+                            <button type="button" role="tab" class="lab2__tab" aria-controls="work-7" aria-selected="true">🏆 SiteCompass</button>
+                            <button type="button" role="tab" class="lab2__tab" aria-controls="work-8" aria-selected="false">Local LLM</button>
+                            <button type="button" role="tab" class="lab2__tab" aria-controls="work-9" aria-selected="false">Data Atoms</button>
+                            <button type="button" role="tab" class="lab2__tab" aria-controls="work-10" aria-selected="false">Ask NUTC</button>
+                            <button type="button" role="tab" class="lab2__tab" aria-controls="work-4" aria-selected="false">Trade Academy</button>
+                            <button type="button" role="tab" class="lab2__tab" aria-controls="work-0" aria-selected="false">Carbon tool</button>
+                            <button type="button" role="tab" class="lab2__tab" aria-controls="work-1" aria-selected="false">HelloIR</button>
+                            <button type="button" role="tab" class="lab2__tab" aria-controls="work-2" aria-selected="false">StayPass</button>
+                            <button type="button" role="tab" class="lab2__tab" aria-controls="work-3" aria-selected="false">Digital twin</button>
+                            <button type="button" role="tab" class="lab2__tab" aria-controls="work-5" aria-selected="false">Career navigator</button>
+                            <button type="button" role="tab" class="lab2__tab" aria-controls="work-6" aria-selected="false">TradeDNA</button>
+                        </div>
+                    </div>
+                    <div class="lab2__work" id="work-8" role="tabpanel" aria-label="Local LLM × ERP" hidden>
+                        <div class="lab2__work-head">
+                            <h3>Local LLM × ERP | An on-premise AI assistant for SMEs <span class="lab2__kind lab2__kind--teacher">Faculty-built</span></h3>
+                            <p class="lab2__work-tagline">Your data stays home · Ask about ERP numbers, contracts and SOPs in plain Chinese</p>
+                        </div>
+                        <figure class="lab2__work-video lab2__mp4 lab2__mp4--v">
+                            <video controls playsinline preload="none" poster="assets/img/local-llm-erp-poster.jpg" aria-label="Local LLM × ERP introduction (vertical, 56 s)">
+                                <source src="assets/video/local-llm-erp-intro.mp4" type="video/mp4">
+                            </video>
+                        </figure>
+                        <div class="lab2__work-body">
+                            <p>A large language model runs on a single laptop and connects to the company's ERP and internal documents, so no data has to go to the cloud. Every answer comes with its evidence.</p>
+                            <ul>
+                                <li><strong>Numbers</strong>: "How does this year's gross margin compare with last year?" → conclusion, table, chart and query</li>
+                                <li><strong>Documents</strong>: contracts, SOPs and policies, answered with file name and page</li>
+                                <li><strong>Trustworthy figures</strong>: produced by pre-written queries; the AI only reads the question and explains the result</li>
+                                <li><strong>Weekly alerts</strong>: dead stock and shortage lists every Monday</li>
+                            </ul>
+                            <a href="#business" class="lab2__demo">🏢 Bring it to your company: free consultation →</a>
+                            <p class="lab2__work-en">PoC demo · simulated data</p>
+                        </div>
+                    </div>
+                    <div class="lab2__work" id="work-9" role="tabpanel" aria-label="Data Atoms" hidden>
+                        <div class="lab2__work-head">
+                            <h3>Data Atoms | Interactive data exploration studio <span class="lab2__kind lab2__kind--teacher">Faculty-built</span></h3>
+                            <p class="lab2__work-tagline">Break data into atoms · Drag fields, get charts, keep data on your computer</p>
+                        </div>
+                        <figure class="lab2__work-video lab2__mp4 lab2__mp4--v">
+                            <video controls playsinline preload="none" poster="assets/img/data-atoms-poster.jpg" aria-label="Data Atoms introduction (vertical, 39 s)">
+                                <source src="assets/video/data-atoms-intro.mp4" type="video/mp4">
+                            </video>
+                        </figure>
+                        <div class="lab2__work-body">
+                            <p>Drag fields to build charts, Tableau- and PyGWalker-style. Upload your own CSV, Excel or JSON, or practise with built-in Japan e-Stat data for 47 prefectures. Everything runs in the browser: no upload, no code.</p>
+                            <a href="data-atoms/" target="_blank" rel="noopener" class="lab2__demo">📊 Open Data Atoms ↗</a>
+                            <ul>
+                                <li>10 chart atoms: bar, line, dual-axis, map, box plot, treemap, scatter, donut and more</li>
+                                <li>Indicator library across 17 domains, pick variables and years</li>
+                                <li>Field prep and grouping, one-click chart and CSV export</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="lab2__work" id="work-10" role="tabpanel" aria-label="Ask NUTC" hidden>
+                        <div class="lab2__work-head">
+                            <h3>“Ask” NUTC campus helper <span class="lab2__kind lab2__kind--teacher">Faculty-built</span></h3>
+                            <p class="lab2__work-tagline">Where to go, what to do on campus? Just ask.</p>
+                        </div>
+                        <a href="campus/ask/" target="_blank" rel="noopener" class="lab2__work-video campus-thumb" aria-label="Open the Ask NUTC campus helper"><img src="assets/img/campus-ask-poster.jpg" alt="Ask NUTC campus helper screen" loading="lazy" width="1280" height="720"></a>
+                        <div class="lab2__work-body">
+                            <p>New students, international students and visitors often don't know where to get things done. Ask in one sentence and the helper explains the place and the procedure, then links to the 3D campus map to walk you there.</p>
+                            <a href="campus/ask/" target="_blank" rel="noopener" class="lab2__demo">💬 Start asking ↗</a>
+                            <ul>
+                                <li>Procedures: student loans, scooter parking permits, leave forms, student visas…</li>
+                                <li>Places: type a room number or office name, linked to the <a href="campus/">3D campus tour</a></li>
+                                <li>Covers campus places, procedures and maps only; official rules stay with each office</li>
+                            </ul>
+                            <p class="lab2__work-en">Beta · Answers are AI-generated, for reference only</p>
+                        </div>
+                    </div>
+                    <div class="lab2__work" id="work-0" role="tabpanel" aria-label="Carbon tool" hidden>
+                        <div class="lab2__work-head">
+                            <h3>Carbon accounting tool “Ni Shuo De Suan” <span class="lab2__kind lab2__kind--teacher">Faculty-built</span></h3>
+                            <p class="lab2__work-tagline">Lightweight, real-time, reduction pathways</p>
+                        </div>
+                        <figure class="ib-video lab2__work-video">
+                            <button type="button" class="ib-video__frame" data-yt="epZr5-JSLLM" aria-label="Play: carbon tool demo">
+                                <img src="https://i.ytimg.com/vi/epZr5-JSLLM/hqdefault.jpg" alt="" loading="lazy">
+                                <span class="ib-video__play" aria-hidden="true"></span>
+                            </button>
+                        </figure>
+                        <div class="lab2__work-body">
+                            <p>An agile carbon-inventory and product-footprint calculator designed for small and medium-sized firms.</p>
+                            <ul>
+                                <li>Converts activity data into emissions automatically</li>
+                                <li>Visualises emission hotspots</li>
+                                <li>Simulates reduction scenarios (ISO 14064)</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="lab2__work" id="work-1" role="tabpanel" aria-label="HelloIR" hidden>
+                        <div class="lab2__work-head">
+                            <h3>HelloIR · institutional research platform <span class="lab2__kind lab2__kind--teacher">Faculty-built</span></h3>
+                            <p class="lab2__work-tagline">Big-data mining, ML early warning, decision dashboards</p>
+                        </div>
+                        <figure class="ib-video lab2__work-video">
+                            <button type="button" class="ib-video__frame" data-yt="bP8hiMcb81g" aria-label="Play: HelloIR introduction">
+                                <img src="https://i.ytimg.com/vi/bP8hiMcb81g/hqdefault.jpg" alt="" loading="lazy">
+                                <span class="ib-video__play" aria-hidden="true"></span>
+                            </button>
+                        </figure>
+                        <div class="lab2__work-body">
+                            <p>Combines higher-education data, machine-learning early-warning models and dashboards to support data-driven planning at universities.</p>
+                            <ul>
+                                <li>Analyses student dropout risk across many dimensions</li>
+                                <li>Flags students who may need help early</li>
+                                <li>Dashboards for institutional indicators</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="lab2__work" id="work-2" role="tabpanel" aria-label="StayPass" hidden>
+                        <div class="lab2__work-head">
+                            <h3>StayPass | On-premise AI passport reader <span class="lab2__kind lab2__kind--teacher">Faculty-built</span></h3>
+                            <p class="lab2__work-tagline">Your data stays home · 98% field accuracy on 100 passports</p>
+                        </div>
+                        <figure class="ib-video lab2__work-video">
+                            <button type="button" class="ib-video__frame" data-yt="WGZ9xWipHys" aria-label="Play: passport reader introduction">
+                                <img src="https://i.ytimg.com/vi/WGZ9xWipHys/hqdefault.jpg" alt="" loading="lazy">
+                                <span class="ib-video__play" aria-hidden="true"></span>
+                            </button>
+                        </figure>
+                        <div class="lab2__work-body">
+                            <p>Reads passport data pages with a vision-language model running on the local machine, so images and personal data never leave the computer.</p>
+                            <ul>
+                                <li>Runs locally: no data leaves the device</li>
+                                <li>ICAO machine-readable-zone check digits plus a second OCR engine</li>
+                                <li>Human sign-off, then batch export to Excel</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="lab2__work" id="work-3" role="tabpanel" aria-label="Digital twin" hidden>
+                        <div class="lab2__work-head">
+                            <h3>CNC factory digital twin <span class="lab2__kind lab2__kind--teacher">Faculty-built</span></h3>
+                            <p class="lab2__work-tagline">See it to manage it: the whole factory in your browser</p>
+                        </div>
+                        <figure class="lab2__work-video lab2__mp4">
+                            <video controls playsinline preload="none" poster="assets/img/cnc-digital-twin-poster.jpg" aria-label="CNC digital twin video">
+                                <source src="assets/video/cnc-digital-twin.mp4" type="video/mp4">
+                            </video>
+                        </figure>
+                        <div class="lab2__work-body">
+                            <p>An electricity bill gives you one number. This digital twin puts the CNC shop floor in the browser and shows each machine’s status, power use and emissions in 3D, so you can simulate before you decide.</p>
+                            <a href="https://cnc-factory-twin.elvischen.chatgpt.site" target="_blank" rel="noopener" class="lab2__demo">🕹️ Try the live demo ↗</a>
+                            <ul>
+                                <li>3D floor: click a machine for spindle speed, power, cumulative kWh and job progress</li>
+                                <li>Power layer: solar self-use, grid supply and export to the grid at a glance</li>
+                                <li>Carbon layer: every purchased kWh converted to kgCO₂e, with output, cost and emissions on one screen</li>
+                            </ul>
+                            <details class="lab2__more">
+                                <summary>More</summary>
+                                <ul>
+                                    <li>Scenarios: cloud cover or a machine fault ripple through alerts, event logs and energy trends</li>
+                                    <li>Scale-up: add a machine and the 3D layout places it automatically</li>
+                                    <li>Next: an IoT gateway linking CNC controllers, smart meters, solar inverters and sensors to the live line (demo data for now)</li>
+                                </ul>
+                            </details>
+                        </div>
+                    </div>
+                    <div class="lab2__work" id="work-4" role="tabpanel" aria-label="Trade Academy" hidden>
+                        <div class="lab2__work-head">
+                            <h3>Trade Academy | Trade × Retail Lab <span class="lab2__kind lab2__kind--joint">Faculty & students</span></h3>
+                            <p class="lab2__work-tagline">The hardest part of teaching trade isn’t the formulas, it’s the real world. Start at the trade fair and close the whole deal.</p>
+                        </div>
+                        <figure class="lab2__work-video lab2__mp4">
+                            <video controls playsinline preload="none" poster="assets/img/trade-academy-poster.jpg" aria-label="Trade Academy promo video (Chinese)">
+                                <source src="assets/video/trade-academy-promo.mp4" type="video/mp4">
+                            </video>
+                        </figure>
+                        <div class="lab2__work-body">
+                            <p>Four hands-on simulators follow one deal from start to finish: find buyers at a trade fair, read shoppers in a corner store, pack the container, then negotiate price and lead time. Change one thing, run it again, compare. (Interface in Chinese.)</p>
+                            <a href="https://nutcelvischen-jpg.github.io/trade-retail-lab/" target="_blank" rel="noopener" class="lab2__demo">🎓 Open Trade Academy ↗</a>
+                            <ul>
+                                <li><a href="https://nutcelvischen-jpg.github.io/trade-retail-lab/expo/" target="_blank" rel="noopener">Expo Flow</a>: place booths, simulate the crowd, compare four layouts</li>
+                                <li><a href="https://nutcelvischen-jpg.github.io/trade-retail-lab/corner/" target="_blank" rel="noopener">Corner Flow</a>: rearrange shelves and equipment in a convenience store</li>
+                                <li>Container packing and post-order negotiation: capacity, MOQ, price and lead time</li>
+                                <li><a href="https://nutcelvischen-jpg.github.io/trade-retail-lab/guide.html" target="_blank" rel="noopener">Learning map and tutorial videos</a></li>
+                            </ul>
+                            <details class="lab2__more">
+                                <summary>More</summary>
+                                <ul>
+                                    <li>Students learn by doing: move a table and see the flow change at once</li>
+                                    <li>Teachers get evidence: like-for-like comparison, adjustable weights, exportable scoring</li>
+                                    <li>Industry can rehearse a floor plan before the build</li>
+                                </ul>
+                            </details>
+                        </div>
+                    </div>
+                    <div class="lab2__work" id="work-5" role="tabpanel" aria-label="Career navigator" hidden>
+                        <div class="lab2__work-head">
+                            <h3>AI career navigator for business students <span class="lab2__kind lab2__kind--teacher">Faculty-built</span></h3>
+                            <p class="lab2__work-tagline">What are AI skills worth in salary?</p>
+                        </div>
+                        <a class="lab2__work-video lab2__site" href="https://nutc-ib-ai-jobs.netlify.app/" target="_blank" rel="noopener">
+                            <span class="lab2__site-num">5,286</span>
+                            <span class="lab2__site-sub">trade and business job ads (104 Job Bank)</span>
+                            <span class="lab2__site-btn">Open the site (Chinese) ↗</span>
+                        </a>
+                        <div class="lab2__work-body">
+                            <p>An econometric study of Taiwanese job ads for trade and business graduates, measuring what AI skills do for pay and careers.</p>
+                            <ul>
+                                <li>2,607 AI-related vs 2,679 non-AI postings</li>
+                                <li>Effect of AI skills on starting pay, negotiable-high-pay offers and senior pay ceilings</li>
+                                <li>Regional and industry premiums, plus a skills self-check and salary calculator</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="lab2__work" id="work-6" role="tabpanel" aria-label="TradeDNA" hidden>
+                        <div class="lab2__work-head">
+                            <h3>TradeDNA | AI listing assistant for Alibaba sellers <span class="lab2__kind lab2__kind--student">Student project</span></h3>
+                            <p class="lab2__work-tagline">AI knows the market. TradeDNA teaches it your company.</p>
+                        </div>
+                        <figure class="ib-video lab2__work-video">
+                            <button type="button" class="ib-video__frame" data-yt="pN4dC92lQnE" aria-label="Play: TradeDNA | AI listing assistant for Alibaba sellers">
+                                <img src="https://i.ytimg.com/vi/pN4dC92lQnE/hqdefault.jpg" alt="" loading="lazy">
+                                <span class="ib-video__play" aria-hidden="true"></span>
+                            </button>
+                        </figure>
+                        <div class="lab2__work-body">
+                            <p>A Chrome side-panel extension that helps cross-border sellers prepare Alibaba listings. Unknown specs are left blank instead of invented, comparisons use transparent formulas, and a person approves every AI suggestion.</p>
+                            <ul>
+                                <li>Imports spreadsheets and product photos and maps the fields</li>
+                                <li>Writes bilingual titles, selling points and SEO keywords</li>
+                                <li>Generates white-background, in-use and creative product images from the original photo</li>
+                            </ul>
+                            <details class="lab2__more">
+                                <summary>More features</summary>
+                                <ul>
+                                    <li>Collects competitor listings while you browse and compares up to 8 side by side</li>
+                                    <li>Dashboard with market average price, price bands, missing-spec alerts and priority fixes</li>
+                                </ul>
+                            </details>
+                        </div>
+                    </div>
+                    <div class="lab2__work" id="work-7" role="tabpanel" aria-label="SiteCompass">
+                        <div class="lab2__work-head">
+                            <h3>SiteCompass | Storefront history and closure-risk check <span class="lab2__kind lab2__kind--student">Student project</span></h3>
+                            <p class="lab2__work-tagline">Before you sign the lease, see how many shops this address has had.</p>
+                            <p class="lab2__award">🏆 1st place nationwide, 2026 InnoServe Awards · Business Governance AI Innovation track</p>
+                        </div>
+                        <figure class="ib-video lab2__work-video">
+                            <button type="button" class="ib-video__frame" data-yt="sJwQNQAaYw0" aria-label="Play: SiteCompass | Storefront history and closure-risk check">
+                                <img src="https://i.ytimg.com/vi/sJwQNQAaYw0/hqdefault.jpg" alt="" loading="lazy">
+                                <span class="ib-video__play" aria-hidden="true"></span>
+                            </button>
+                        </figure>
+                        <div class="lab2__work-body">
+                            <p>A site-selection tool for people opening a shop. It links 2.7 million company registration records (2013–2026) into 2.88 million address histories and cross-checks tax, population and rent data.</p>
+                            <ul>
+                                <li>One-sentence search: what shop, which area, what budget</li>
+                                <li>3D "signboard strata": one column per address, one layer per business, coloured by open, closed or moved</li>
+                                <li>Checks whether a registered business is really operating, using invoice records</li>
+                            </ul>
+                            <details class="lab2__more">
+                                <summary>More features</summary>
+                                <ul>
+                                    <li>Three-year closure-risk model, back-tested on 113,000 new shops: 6% closure in the safest group vs 36% in the riskiest</li>
+                                    <li>AI pre-lease report in which every number must cite its government source</li>
+                                </ul>
+                            </details>
+                        </div>
+                    </div>
+                    <div class="lab2__works-nav">
+                        <button type="button" class="lab2__arrow" data-dir="-1" aria-label="Previous work">‹</button>
+                        <span class="lab2__count">1 / 11</span>
+                        <button type="button" class="lab2__arrow" data-dir="1" aria-label="Next work">›</button>
+                    </div>
+                    <p class="en-note" style="text-align:center;margin-top:.4rem">Videos are narrated in Chinese.</p>
+                </div>
+
+                <div class="lab2__foot">
+                    <p>✨ <strong>We're recruiting:</strong> students who want to build AI agents, automate business work and turn ideas into products. Collaborations with companies and researchers are welcome too.</p>
+                    <div class="lab2__actions">
+                        <a href="assets/img/icma_poster_editorial_light.png" target="_blank" class="lab2__poster">
+                            <img src="assets/img/icma_poster_thumb.jpg" alt="" loading="lazy">
+                            <span>Lab poster (Chinese) ↗</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--===== BUSINESS =====-->
+        <section class="section bd-grid biz" id="business">
+            <h2 class="section-title">AI partner for business<small>Training · On-premise AI · Agents · Dashboards · Carbon</small></h2>
+
+            <div class="biz__hook">
+                <p class="biz__lead">We don’t just teach AI. We put it to work in your processes.</p>
+                <p class="biz__q">Sound familiar?</p>
+                <ul class="biz__pains">
+                    <li>Enquiries, quotes and replies eat the whole day</li>
+                    <li>You want AI but can't send client data or prices to the cloud</li>
+                    <li>Numbers live in a dozen spreadsheets and reports take days</li>
+                    <li>Buyers ask for carbon inventories and you don't know where to start</li>
+                    <li>Staff chat with ChatGPT but don't use it for real work</li>
+                </ul>
+                <p class="biz__answer">Ticked one? We can help. We know e-commerce, supply chains and carbon management, we build AI, and we have deployed it in real companies.</p>
+            </div>
+
+            <div class="biz__grid">
+                <div class="biz__card">
+                    <span class="biz__icon" aria-hidden="true">🎓</span>
+                    <h3>AI training</h3>
+                    <p>Hands-on AI courses for managers and front-line staff, aligned with the iPAS AI and net-zero certifications.</p>
+                    <span class="biz__proof">✓ Ministry of Labor programmes, science museum, university series</span>
+                </div>
+                <div class="biz__card">
+                    <span class="biz__icon" aria-hidden="true">🔒</span>
+                    <h3>On-premise AI</h3>
+                    <p>Use AI without sending data out: local models on your own machines keep client data, prices and personal data in-house.</p>
+                    <span class="biz__proof">✓ StayPass: 98% field accuracy on 100 passports</span>
+                </div>
+                <div class="biz__card">
+                    <span class="biz__icon" aria-hidden="true">🤖</span>
+                    <h3>AI agents & workflow automation</h3>
+                    <p>Hand quotes, enquiry replies, reports and listings to agents and n8n / Make workflows that run 24/7.</p>
+                    <span class="biz__proof">✓ ITRI AI transformation projects, Haifeng Machinery</span>
+                </div>
+                <div class="biz__card">
+                    <span class="biz__icon" aria-hidden="true">📊</span>
+                    <h3>Custom software & dashboards</h3>
+                    <p>MRP scheduling, supply-chain visibility and operations analytics, turned into dashboards managers read at a glance.</p>
+                    <span class="biz__proof">✓ Corning Taiwan MRP & E2E visibility, HelloIR</span>
+                </div>
+                <div class="biz__card">
+                    <span class="biz__icon" aria-hidden="true">🌱</span>
+                    <h3>Carbon inventory (ISO 14064)</h3>
+                    <p>Led by an ISO 14064-1 lead verifier: boundaries, quantification and reduction pathways, with our own carbon tool.</p>
+                    <span class="biz__proof">✓ ITRI-backed inventories for manufacturers</span>
+                </div>
+            </div>
+
+            <ol class="biz__steps" aria-label="How we work"><li><span>1</span>Free consultation</li><li><span>2</span>Small pilot on one pain point</li><li><span>3</span>Full roll-out</li><li><span>4</span>Training & hand-over</li></ol>
+
+            <div class="biz__cta">
+                <div>
+                    <strong>🎁 Free 30-minute consultation</strong>
+                    <span>Tell us the one process that hurts most and we’ll tell you whether and how AI can fix it. Contracts can go through the university’s industry-collaboration office.</span>
+                </div>
+            </div>
+            <p class="biz__partners">Worked with: Corning Taiwan · ITRI · CRIS · Haifeng Machinery · Harbor Precision</p>
+        </section>
+
+        <!--===== AWARDS =====-->
+        <section class="section bd-grid" id="awards">
+            <h2 class="section-title">Awards<small>Student mentorship and honours</small></h2>
+            <ul class="en-list">
+                <li><strong>1st place nationwide (2026)</strong>, 31st InnoServe Awards (大專校院資訊應用服務創新競賽), Business Governance AI Innovation track: SiteCompass, a storefront site-selection and closure-risk tool built on company registration open data (student team, as advisor)</li>
+                <li><strong>National champion (2025)</strong>, National Electronic Design Innovation Competition: a multi-model AI-agent system for retail sales analytics (student team, as advisor)</li>
+                <li><strong>1st place nationwide</strong>, 10th Alibaba.com B2B Cross-Border E-Commerce Competition for Taiwanese universities (2024–25, with Haifeng Machinery); also 2nd (2023–24, 2022–23) and 3rd (2024–25, 2022)</li>
+                <li><strong>Highly cited paper</strong>, <em>Journal of Cleaner Production</em> · Member, Phi Tau Phi Scholastic Honor Society</li>
+            </ul>
+            <p class="en-note">Full list: <a href="awards.html">Awards page (Chinese)</a></p>
+        </section>
+    </main>
+
+    <!--===== FOOTER =====-->
+    <footer class="footer section">
+        <div class="footer__container bd-grid">
+            <div class="footer__data">
+                <h2 class="footer__title">Dr. Chun-Chih Chen</h2>
+            </div>
+            <div class="footer__data">
+                <h2 class="footer__title">On this page</h2>
+                <ul>
+                    <li><a href="#research" class="footer__link">Research</a></li>
+                    <li><a href="#laboratory" class="footer__link">ICMA Lab</a></li>
+                    <li><a href="index.html" class="footer__link" lang="zh-Hant">中文版</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="footer__copy">&copy; 2026 Chen. All rights reserved.</p>
+    </footer>
+
+    <script src="https://unpkg.com/scrollreveal"></script>
+    <script src="assets/js/main.js?v=10.9"></script>
+</body>
+
+</html>

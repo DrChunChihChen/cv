@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="陳俊智博士主持之國科會專題研究、台灣康寧等企業產學合作、工研院碳盤查與 AI 轉型計畫（2021–2026）。">
+
+    <!-- ===== CSS ===== -->
+    <link rel="stylesheet" href="assets/css/styles.css?v=10.9">
+
+    <!-- ===== BOX ICONS ===== -->
+    <link href='https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css' rel='stylesheet'>
+
+    <title>研究與產學專案 Projects | 陳俊智 博士 Dr. Chun-Chih Chen</title>
+    <link rel="canonical" href="https://drchunchihchen.github.io/cv/projects.html">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://drchunchihchen.github.io/cv/projects.html">
+    <meta property="og:title" content="研究與產學專案 Projects | 陳俊智 博士 Dr. Chun-Chih Chen">
+    <meta property="og:description" content="陳俊智博士主持之國科會專題研究、台灣康寧等企業產學合作、工研院碳盤查與 AI 轉型計畫（2021–2026）。">
+    <meta property="og:image" content="https://drchunchihchen.github.io/cv/assets/img/icma_poster_editorial_light.png">
+
+    <style>
+        .project-section {
+            margin-bottom: 3rem;
+            width: 100%;
+        }
+
+        .category-title {
+            font-size: 1.3rem;
+            color: var(--first-color);
+            margin-bottom: 1.2rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            border-bottom: 2px solid #e9ecef;
+            padding-bottom: 0.5rem;
+        }
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 1.5rem;
+        }
+
+        .project-card {
+            background: #fff;
+            padding: 1.4rem;
+            border-radius: 0.75rem;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+            border: 1px solid #edf2f7;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .project-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 8px 25px rgba(108, 99, 255, 0.12);
+        }
+
+        .project-card__header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            gap: 0.5rem;
+            margin-bottom: 0.6rem;
+        }
+
+        .project-card__title {
+            font-size: 1.05rem;
+            font-weight: 600;
+            color: #2d3748;
+            line-height: 1.4;
+        }
+
+        .badge-status {
+            padding: 0.2rem 0.55rem;
+            font-size: 0.75rem;
+            border-radius: 4px;
+            font-weight: 600;
+            white-space: nowrap;
+        }
+
+        .badge-active {
+            background-color: #e6fffa;
+            color: #234e52;
+            border: 1px solid #b2f5ea;
+        }
+
+        .badge-completed {
+            background-color: #edf2f7;
+            color: #4a5568;
+        }
+
+        .project-meta {
+            font-size: 0.85rem;
+            color: #718096;
+            margin-bottom: 0.6rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.8rem;
+        }
+
+        .project-meta span {
+            display: flex;
+            align-items: center;
+            gap: 0.25rem;
+        }
+
+        .project-desc {
+            font-size: 0.9rem;
+            color: #4a5568;
+            line-height: 1.5;
+            margin-bottom: 0.8rem;
+        }
+
+        .project-tag {
+            display: inline-block;
+            background: #f0f4ff;
+            color: var(--first-color);
+            padding: 0.15rem 0.5rem;
+            border-radius: 4px;
+            font-size: 0.78rem;
+            font-weight: 500;
+        }
+
+        .highlight-stat-banner {
+            background: linear-gradient(135deg, #6C63FF 0%, #4070F4 100%);
+            color: #fff;
+            padding: 1.8rem;
+            border-radius: 0.75rem;
+            margin-bottom: 2.5rem;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 1.5rem;
+            text-align: center;
+        }
+
+        .stat-box h3 {
+            font-size: 1.8rem;
+            margin-bottom: 0.2rem;
+            color: #fff;
+        }
+
+        .stat-box p {
+            font-size: 0.85rem;
+            opacity: 0.9;
+        }
+    </style>
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg?v=3">
+    <link rel="alternate icon" href="favicon.ico">
+</head>
+
+<body>
+    <!--===== HEADER =====-->
+    <header class="l-header">
+        <div class="nav__backdrop" id="nav-backdrop"></div>
+        <nav class="nav bd-grid">
+            <div>
+                <a href="index.html" class="nav__logo">Chen</a>
+            </div>
+
+            <div class="nav__menu" id="nav-menu">
+                <div class="nav__header-mobile">
+                    <span class="nav__header-title"><i class='bx bx-compass'></i> 網站導覽</span>
+                    <i class='bx bx-x nav__close' id="nav-close"></i>
+                </div>
+
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="index.html#laboratory" class="nav__link">
+                            <span class="nav__link-content"><i class='bx bx-brain'></i> <span class="nav__link-text-zh">實驗室 </span><span class="nav__link-text-en">Lab</span></span>
+                        </a>
+                    </li>
+                    <li class="nav__item nav__item--drop">
+                        <a href="publications.html" class="nav__link active">
+                            <span class="nav__link-content"><i class='bx bx-book-open'></i> <span class="nav__link-text-zh">研究成果 ▾</span><span class="nav__link-text-en">Research</span></span>
+                        </a>
+                        <ul class="nav__sub"><li><a href="publications.html" class="nav__sublink">著作論文 Publications</a></li><li><a href="projects.html" class="nav__sublink active">產學專案 Projects</a></li><li><a href="talks.html" class="nav__sublink">演講 Talks</a></li><li><a href="analytics.html" class="nav__sublink">數據分析 Analytics</a></li></ul>
+                    </li>
+                    <li class="nav__item">
+                        <a href="teaching.html" class="nav__link">
+                            <span class="nav__link-content"><i class='bx bx-chalkboard'></i> <span class="nav__link-text-zh">教學資源 </span><span class="nav__link-text-en">Teaching</span></span>
+                        </a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="awards.html" class="nav__link">
+                            <span class="nav__link-content"><i class='bx bx-trophy'></i> <span class="nav__link-text-zh">榮譽獲獎 </span><span class="nav__link-text-en">Awards</span></span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="nav__toggle" id="nav-toggle">
+                <i class='bx bx-menu'></i>
+            </div>
+        </nav>
+    </header>
+
+    <main class="l-main">
+        <!--===== HOME INTRO =====-->
+        <section class="page-hero" id="home">
+            <div class="page-hero__inner bd-grid">
+                <div class="page-hero__text">
+                    <a href="index.html" class="page-hero__back">← 回首頁</a>
+                    <span class="hero__eyebrow">研究成果 · Research</span>
+                    <h1 class="page-hero__title">研究與產學專案<small>Research & Industry Projects</small></h1>
+                    <p class="page-hero__desc">國科會專題研究與企業數位轉型計畫（2021 – 2026）</p>
+                    <div class="home__buttons"><a href="#projects" class="home__button">看專案 ↓</a></div>
+                </div>
+                <div class="page-hero__art pf-card--c3">
+                    <div class="pf-card__art">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--===== PROJECTS CONTENT =====-->
+        <section class="section bd-grid" id="projects">
+            
+
+            <!-- Metric Highlights (Humble & Qualitative) -->
+            <div class="highlight-stat-banner">
+                <div class="stat-box">
+                    <h3>雙軌研究</h3>
+                    <p>永續淨零 × AI 智慧轉型</p>
+                </div>
+                <div class="stat-box">
+                    <h3>15+ 計畫</h3>
+                    <p>國科會專題與產學合作</p>
+                </div>
+                <div class="stat-box">
+                    <h3>AI 智慧代理人</h3>
+                    <p>製造業運籌與自動化轉型</p>
+                </div>
+            </div>
+
+            <!-- 產學合作夥伴 (Industry & Research Partners) -->
+            <div style="background: #ffffff; border: 1px solid #e2e8f0; border-radius: 0.75rem; padding: 1.25rem 1.5rem; margin-bottom: 2rem; box-shadow: 0 4px 12px rgba(0,0,0,0.03);">
+                <div style="font-size: 1rem; font-weight: 700; color: #1e293b; margin-bottom: 0.75rem; display: flex; align-items: center; gap: 0.5rem;">
+                    <i class='bx bx-buildings' style="color: var(--first-color); font-size: 1.25rem;"></i>
+                    產學合作夥伴 (Industry & Research Partners)
+                </div>
+                <div style="display: flex; flex-wrap: wrap; gap: 0.6rem;">
+                    <span style="background: #f8fafc; border: 1px solid #cbd5e1; color: #334155; padding: 0.35rem 0.85rem; border-radius: 20px; font-size: 0.85rem; font-weight: 600; display: inline-flex; align-items: center; gap: 0.4rem;">
+                        <i class='bx bxs-check-shield' style="color: var(--first-color);"></i> 台灣康寧
+                    </span>
+                    <span style="background: #f8fafc; border: 1px solid #cbd5e1; color: #334155; padding: 0.35rem 0.85rem; border-radius: 20px; font-size: 0.85rem; font-weight: 600; display: inline-flex; align-items: center; gap: 0.4rem;">
+                        <i class='bx bxs-check-shield' style="color: var(--first-color);"></i> <a href="https://impacts.cloud/index.html" target="_blank" style="color: inherit; text-decoration: none;">快思 (CRIS)</a>
+                    </span>
+                    <span style="background: #f8fafc; border: 1px solid #cbd5e1; color: #334155; padding: 0.35rem 0.85rem; border-radius: 20px; font-size: 0.85rem; font-weight: 600; display: inline-flex; align-items: center; gap: 0.4rem;">
+                        <i class='bx bxs-check-shield' style="color: var(--first-color);"></i> 丞桀有限公司
+                    </span>
+                    <span style="background: #f8fafc; border: 1px solid #cbd5e1; color: #334155; padding: 0.35rem 0.85rem; border-radius: 20px; font-size: 0.85rem; font-weight: 600; display: inline-flex; align-items: center; gap: 0.4rem;">
+                        <i class='bx bxs-check-shield' style="color: var(--first-color);"></i> 寶暉有限公司
+                    </span>
+                    <span style="background: #f8fafc; border: 1px solid #cbd5e1; color: #334155; padding: 0.35rem 0.85rem; border-radius: 20px; font-size: 0.85rem; font-weight: 600; display: inline-flex; align-items: center; gap: 0.4rem;">
+                        <i class='bx bxs-check-shield' style="color: var(--first-color);"></i> 世聚
+                    </span>
+                    <span style="background: #f8fafc; border: 1px solid #cbd5e1; color: #334155; padding: 0.35rem 0.85rem; border-radius: 20px; font-size: 0.85rem; font-weight: 600; display: inline-flex; align-items: center; gap: 0.4rem;">
+                        <i class='bx bxs-check-shield' style="color: var(--first-color);"></i> 海峰機械
+                    </span>
+                    <span style="background: #f8fafc; border: 1px solid #cbd5e1; color: #334155; padding: 0.35rem 0.85rem; border-radius: 20px; font-size: 0.85rem; font-weight: 600; display: inline-flex; align-items: center; gap: 0.4rem;">
+                        <i class='bx bxs-check-shield' style="color: var(--first-color);"></i> 哈伯精密
+                    </span>
+                </div>
+            </div>
+
+            <!-- 1. 最新產學合作計畫 -->
+            <div class="project-section">
+                <h3 class="sub-title"><i class='bx bx-rocket'></i> 最新產學合作計畫<small>Latest Industry Collaborations</small></h3>
+                <div class="project-grid">
+                    <div class="project-card">
+                        <div>
+                            <div class="project-card__header">
+                                <span class="project-card__title">「智鏈創新 iPlan」關稅韌性 × AI 智能低碳轉型計畫 — 供應鏈數位升級與治理制度化委託研究</span>
+                                <span class="badge-status badge-active">執行中 (2026)</span>
+                            </div>
+                            <div class="project-meta">
+                                <span><i class='bx bx-buildings'></i> 合作單位：<a href="https://impacts.cloud/index.html" target="_blank" style="color: inherit; text-decoration: underline;">快思 (CRIS)</a>、日堡精密</span>
+                                <span><i class='bx bx-user'></i> 計畫主持人</span>
+                            </div>
+                            <p class="project-desc">針對地緣政治關稅變局與低碳供應鏈規範，融合供應鏈 APS 模型與 AI 算法，推動企業供應鏈韌性升級與治理制度化。</p>
+                        </div>
+                        <span class="project-tag">供應鏈韌性 × AI 智能低碳轉型</span>
+                    </div>
+
+                    <div class="project-card">
+                        <div>
+                            <div class="project-card__header">
+                                <span class="project-card__title">AI 雙軌轉型跨境電商行銷與知識數位化計畫</span>
+                                <span class="badge-status badge-completed">已結案</span>
+                            </div>
+                            <div class="project-meta">
+                                <span><i class='bx bx-buildings'></i> 合作單位：工研院 (ITRI)、海峰機械</span>
+                                <span><i class='bx bx-user'></i> 計畫主持人</span>
+                            </div>
+                            <p class="project-desc">結合跨境 B2B 電商實務與生成式 AI 工具，建立智慧行銷視覺與多語知識數位化系統，加速傳統機械製造業出海開拓海外市場。</p>
+                        </div>
+                        <span class="project-tag">跨境電商 × AI 知識數位化</span>
+                    </div>
+
+                    <div class="project-card">
+                        <div>
+                            <div class="project-card__header">
+                                <span class="project-card__title">AI 數位師徒制與智識傳承升級加值計畫</span>
+                                <span class="badge-status badge-completed">已結案</span>
+                            </div>
+                            <div class="project-meta">
+                                <span><i class='bx bx-buildings'></i> 合作單位：工研院 (ITRI)、哈伯精密</span>
+                                <span><i class='bx bx-user'></i> 計畫主持人</span>
+                            </div>
+                            <p class="project-desc">運用大語言模型 (LLM) 與企業專有知識庫技術，打造智慧製造領域的「AI 數位師徒制」，實現資深技師關鍵隱性知識的數位化萃取與傳承。</p>
+                        </div>
+                        <span class="project-tag">LLM × 智慧製造智識傳承</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2. 國科會專題研究計畫 -->
+            <div class="project-section">
+                <h3 class="sub-title"><i class='bx bx-bulb'></i> 國科會專題研究計畫<small>NSTC Research Grants</small></h3>
+                <div class="project-grid">
+                    <!-- 智慧代理人計畫 (國科會) -->
+                    <div class="project-card">
+                        <div>
+                            <div class="project-card__header">
+                                <span class="project-card__title">智慧代理人：解決台灣製造業人才與數據雙重赤字的轉型藍圖</span>
+                                <span class="badge-status badge-active">執行中</span>
+                            </div>
+                            <div class="project-meta">
+                                <span><i class='bx bx-calendar'></i> 2025/12/01 ~ 2026/11/30</span>
+                                <span><i class='bx bx-user'></i> 計畫主持人</span>
+                                <span><i class='bx bx-landmark'></i> 國家科學及技術委員會 (國科會 NSTC)</span>
+                            </div>
+                            <p class="project-desc">針對台灣製造業面臨的高階專業人才短缺與數據孤島（雙重赤字）痛點，建構以智慧代理人 (AI Agents) 與大語言模型為核心的運籌轉型藍圖與決策輔助機制。</p>
+                        </div>
+                        <span class="project-tag">國科會專題研究計畫 (NSTC)</span>
+                    </div>
+
+                    <div class="project-card">
+                        <div>
+                            <div class="project-card__header">
+                                <span class="project-card__title">永續道路的不平等性：外國投資對區域經濟、能源與環境趨勢的影響</span>
+                                <span class="badge-status badge-active">執行中</span>
+                            </div>
+                            <div class="project-meta">
+                                <span><i class='bx bx-calendar'></i> 2025.08 - 2026.07</span>
+                                <span><i class='bx bx-user'></i> 計畫主持人</span>
+                            </div>
+                            <p class="project-desc">深入分析外國直接投資 (FDI) 在全球與區域永續轉型進程中，如何造成不同區域間環境承載力與能源轉型的非對稱影響，為國家政策提供科學依據。</p>
+                        </div>
+                        <span class="project-tag">國科會專題研究計畫</span>
+                    </div>
+
+                    <div class="project-card">
+                        <div>
+                            <div class="project-card__header">
+                                <span class="project-card__title">以深度學習方法模擬歐盟循環經濟、能源消耗、環境永續、與經濟成長之系統動態模型</span>
+                                <span class="badge-status badge-completed">已結案</span>
+                            </div>
+                            <div class="project-meta">
+                                <span><i class='bx bx-calendar'></i> 2022.08 - 2023.07</span>
+                                <span><i class='bx bx-user'></i> 計畫主持人</span>
+                            </div>
+                            <p class="project-desc">運用深度學習模型模擬跨國複雜系統，結合系統動態學解析歐盟循環經濟政策、能源結構轉型與生態足跡之動態因果關係。</p>
+                        </div>
+                        <span class="project-tag">國科會新進人員研究計畫</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3. 台灣康寧長期策略合作系列 -->
+            <div class="project-section">
+                <h3 class="sub-title"><i class='bx bx-network-chart'></i> 台灣康寧長期策略夥伴產學計畫<small>Corning Taiwan Strategic Partnership</small></h3>
+                <div class="project-grid">
+                    <div class="project-card">
+                        <div>
+                            <div class="project-card__header">
+                                <span class="project-card__title">台灣康寧供應鏈回收材料 MRP Python 與 LLM API 發展及訓練</span>
+                                <span class="badge-status badge-completed">已結案</span>
+                            </div>
+                            <div class="project-meta">
+                                <span><i class='bx bx-calendar'></i> 2025.04 - 2025.12</span>
+                                <span><i class='bx bx-user'></i> 計畫主持人</span>
+                            </div>
+                            <p class="project-desc">針對循環回收材料供應鏈，開發 Python 物料需求規劃 (MRP) 運算引擎與客製化 LLM API 智能輔助系統，實現智慧化排程優化。</p>
+                        </div>
+                        <span class="project-tag">LLM API × MRP 智慧排程</span>
+                    </div>
+
+                    <div class="project-card">
+                        <div>
+                            <div class="project-card__header">
+                                <span class="project-card__title">Taiwan Logistics MRP model development project</span>
+                                <span class="badge-status badge-completed">已結案</span>
+                            </div>
+                            <div class="project-meta">
+                                <span><i class='bx bx-calendar'></i> 2024.08 - 2024.11</span>
+                                <span><i class='bx bx-user'></i> 計畫主持人</span>
+                            </div>
+                            <p class="project-desc">針對台灣康寧物流供應鏈設計客製化 MRP 邏輯模型，強化多工廠與倉庫間之即時庫存平衡與預測能力。</p>
+                        </div>
+                        <span class="project-tag">Logistics MRP Optimization</span>
+                    </div>
+
+                    <div class="project-card">
+                        <div>
+                            <div class="project-card__header">
+                                <span class="project-card__title">供應鏈循環回收包裝材料 E2E Visibility 模型可視化開發暨數據培訓</span>
+                                <span class="badge-status badge-completed">已結案</span>
+                            </div>
+                            <div class="project-meta">
+                                <span><i class='bx bx-calendar'></i> 2023.05 - 2024.03</span>
+                                <span><i class='bx bx-user'></i> 計畫主持人</span>
+                            </div>
+                            <p class="project-desc">建立包裝材料端到端 (E2E) 循環追蹤模型與戰情儀表板，搭配跨部門數據分析人才培育，顯著提升循環利用週轉率。</p>
+                        </div>
+                        <span class="project-tag">E2E Visibility × 循環經濟</span>
+                    </div>
+
+                    <div class="project-card">
+                        <div>
+                            <div class="project-card__header">
+                                <span class="project-card__title">8.6 代 FS, FG 和 MDP E2E visibility 機器學習模型開發與 SCM 培訓</span>
+                                <span class="badge-status badge-completed">已結案</span>
+                            </div>
+                            <div class="project-meta">
+                                <span><i class='bx bx-calendar'></i> 2023.01 - 2023.10</span>
+                                <span><i class='bx bx-user'></i> 計畫主持人</span>
+                            </div>
+                            <p class="project-desc">運用機器學習演算法建構高世代玻璃產線可視化預測模型，並推動企業內部 SCM 巨量資料分析與機器學習教育訓練。</p>
+                        </div>
+                        <span class="project-tag">Machine Learning × SCM</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4. 企業碳盤查與智慧化轉型 -->
+            <div class="project-section">
+                <h3 class="sub-title"><i class='bx bx-line-chart'></i> 企業碳盤查與智慧化轉型計畫<small>Carbon Accounting & Smart Transformation</small></h3>
+                <div class="project-grid">
+                    <div class="project-card">
+                        <div>
+                            <div class="project-card__header">
+                                <span class="project-card__title">工研院-世聚公司碳盤查服務計畫</span>
+                                <span class="badge-status badge-completed">已結案</span>
+                            </div>
+                            <div class="project-meta">
+                                <span><i class='bx bx-calendar'></i> 2025.03 - 2025.08</span>
+                                <span><i class='bx bx-user'></i> 計畫主持人</span>
+                            </div>
+                            <p class="project-desc">針對企業營運與產品溫室氣體排放進行系統化碳盤查、邊界界定與排放量量化，制定科學減碳路徑規劃。</p>
+                        </div>
+                        <span class="project-tag">ISO 14064 碳盤查實務</span>
+                    </div>
+
+                    <div class="project-card">
+                        <div>
+                            <div class="project-card__header">
+                                <span class="project-card__title">固滿德機車輪胎產線生產報工與效能提升智慧化轉型</span>
+                                <span class="badge-status badge-completed">已結案</span>
+                            </div>
+                            <div class="project-meta">
+                                <span><i class='bx bx-calendar'></i> 2024.03 - 2025.02</span>
+                                <span><i class='bx bx-user'></i> 計畫主持人</span>
+                            </div>
+                            <p class="project-desc">協助輪胎製造大廠建置數位化即時生產報工系統，透過物聯數據串接消除瓶頸工序，實現產線效能躍升。</p>
+                        </div>
+                        <span class="project-tag">智慧製造 × 數位生產報工</span>
+                    </div>
+
+                    <div class="project-card">
+                        <div>
+                            <div class="project-card__header">
+                                <span class="project-card__title">工研院 - 寶暉有限公司碳盤查服務計畫</span>
+                                <span class="badge-status badge-completed">已結案</span>
+                            </div>
+                            <div class="project-meta">
+                                <span><i class='bx bx-calendar'></i> 2023.06 - 2023.10</span>
+                                <span><i class='bx bx-user'></i> 計畫主持人</span>
+                            </div>
+                            <p class="project-desc">與工研院合作推動中小企業溫室氣體盤查輔導，落實在地工具製造產業低碳供應鏈標準對接。</p>
+                        </div>
+                        <span class="project-tag">中小企業淨零輔導</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5. 人才培育與學門實務計畫 -->
+            <div class="project-section">
+                <h3 class="sub-title"><i class='bx bx-award'></i> 人才培育實務學程與國際交流<small>Talent Cultivation Programs</small></h3>
+                <div class="project-grid">
+                    <div class="project-card">
+                        <div>
+                            <div class="project-card__header">
+                                <span class="project-card__title">勞動部就業學程：國際商展虛實 - AR、AI 整合應用人才培育實務學程</span>
+                                <span class="badge-status badge-active">連續兩期主持</span>
+                            </div>
+                            <div class="project-meta">
+                                <span><i class='bx bx-calendar'></i> 113 - 115 學年度 (2024 - 2026)</span>
+                                <span><i class='bx bx-user'></i> 計畫主持人</span>
+                            </div>
+                            <p class="project-desc">引導國貿與商學院學生掌握 AR 虛實融合、生成式 AI 工具與跨境展覽數位行銷技術，連續兩年培育接軌全球產業之跨域即戰力人才。</p>
+                        </div>
+                        <span class="project-tag">勞動部就業學程</span>
+                    </div>
+
+                    <div class="project-card">
+                        <div>
+                            <div class="project-card__header">
+                                <span class="project-card__title">教育部新南向學海築夢：泰國偉誠集團海外實習計畫</span>
+                                <span class="badge-status badge-completed">已結案</span>
+                            </div>
+                            <div class="project-meta">
+                                <span><i class='bx bx-calendar'></i> 2024.07 - 2024.08</span>
+                                <span><i class='bx bx-user'></i> 協同主持人</span>
+                            </div>
+                            <p class="project-desc">選送優秀學子赴泰國知名製造台商集團進行海外深度實習，拓展東南亞市場貿易供應鏈實務經驗。</p>
+                        </div>
+                        <span class="project-tag">教育部學海築夢</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6. USR 大學社會責任與地方永續實踐計畫 -->
+            <div class="project-section">
+                <h3 class="sub-title"><i class='bx bx-globe'></i> 大學社會責任 (USR) 與地方永續實踐<small>University Social Responsibility</small></h3>
+                <div class="project-grid">
+                    <div class="project-card" style="border-left: 4px solid #10b981;">
+                        <div>
+                            <div class="project-card__header">
+                                <span class="project-card__title">國立臺中科技大學 USR 計畫 — 小半天永續低碳漫遊與遊程碳盤查實務手冊</span>
+                                <span class="badge-status badge-active" style="background-color: #ecfdf5; color: #065f46; border-color: #a7f3d0;">USR 專案網站</span>
+                            </div>
+                            <div class="project-meta">
+                                <span><i class='bx bx-map-pin'></i> 場域：南投鹿谷小半天社區</span>
+                                <span><i class='bx bx-user'></i> 子計畫主持人</span>
+                            </div>
+                            <p class="project-desc">
+                                針對南投小半天社區推動在地生態旅遊與淨零轉型，研發「遊程碳盤查計算模型」，完整建置「小半天永續低碳漫遊實務手冊」互動成果網站與影音導覽系統，引導旅客與旅宿業者實踐低碳生活與綠色旅遊。
+                            </p>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 0.5rem; flex-wrap: wrap; gap: 0.5rem;">
+                            <span class="project-tag" style="background: #ecfdf5; color: #059669;">USR 大學社會責任 × 低碳遊程</span>
+                            <a href="https://drchunchihchen.github.io/xiaobantian-carbon-tourism/#videos" target="_blank" class="home__button"
+                                style="padding: 0.35rem 0.8rem; font-size: 0.8rem; background: #059669; border-radius: 4px;">
+                                <i class='bx bx-link-external'></i> 瀏覽 USR 成果網站與影音
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 7. 自研 AI 與決策軟體系統 -->
+            <div class="project-section">
+                <h3 class="sub-title"><i class='bx bx-laptop'></i> 自研 AI 與決策軟體系統<small>Proprietary Decision Software & Systems</small></h3>
+                <div class="project-grid">
+                    <div class="project-card">
+                        <div>
+                            <div class="project-card__header">
+                                <span class="project-card__title">碳盤查 / 足跡軟體：「你說的算」</span>
+                                <span class="badge-status badge-active">自研軟體工具</span>
+                            </div>
+                            <div class="project-meta">
+                                <span><i class='bx bx-leaf'></i> 溫室氣體與活動數據量化分析系統</span>
+                            </div>
+                            <p class="project-desc">
+                                專為中小企業與組織設計之敏捷型碳盤查與碳足跡計算工具，支援活動數據自動換算、碳排熱點可視化分析與減碳情境模擬。
+                            </p>
+                        </div>
+                        <figure class="ib-video project-video">
+                            <button type="button" class="ib-video__frame" data-yt="epZr5-JSLLM" aria-label="播放：你說的算 軟體操作影片">
+                                <img src="https://i.ytimg.com/vi/epZr5-JSLLM/hqdefault.jpg" alt="" loading="lazy">
+                                <span class="ib-video__play" aria-hidden="true"></span>
+                            </button>
+                        </figure>
+                        <span class="project-tag" style="align-self: flex-start;">ISO 14064 / 碳足跡軟體</span>
+                    </div>
+
+                    <div class="project-card">
+                        <div>
+                            <div class="project-card__header">
+                                <span class="project-card__title">HelloIR 智慧校務分析與決策支援平台</span>
+                                <span class="badge-status badge-active">產品展示</span>
+                            </div>
+                            <div class="project-meta">
+                                <span><i class='bx bx-line-chart'></i> 高等教育校務研究 (IR) 智慧系統</span>
+                            </div>
+                            <p class="project-desc">
+                                整合高等教育巨量數據、機器學習預警演算法與動態儀表板，提供跨維度學生休退學風險分析與校務發展量化決策支援。
+                            </p>
+                        </div>
+                        <figure class="ib-video project-video">
+                            <button type="button" class="ib-video__frame" data-yt="bP8hiMcb81g" aria-label="播放：HelloIR 產品介紹影片">
+                                <img src="https://i.ytimg.com/vi/bP8hiMcb81g/hqdefault.jpg" alt="" loading="lazy">
+                                <span class="ib-video__play" aria-hidden="true"></span>
+                            </button>
+                        </figure>
+                        <span class="project-tag" style="align-self: flex-start;">Machine Learning × 校務研究</span>
+                    </div>
+
+                    <div class="project-card">
+                        <div>
+                            <div class="project-card__header">
+                                <span class="project-card__title">StayPass 宅護照：地端 AI 護照辨識系統</span>
+                                <span class="badge-status badge-active">地端 AI · 資料不外流</span>
+                            </div>
+                            <div class="project-meta">
+                                <span><i class='bx bx-id-card'></i> 實測 100 本護照，欄位正確率 98%</span>
+                            </div>
+                            <p class="project-desc">
+                                在本機以視覺語言模型辨識護照資料頁，影像與個資完全不離開電腦。結合 ICAO 機讀碼（MRZ）檢查碼驗證、雙引擎交叉比對與人工確認流程，可批次匯出 Excel，大幅減少人工輸入錯誤。
+                            </p>
+                        </div>
+                        <figure class="ib-video project-video">
+                            <button type="button" class="ib-video__frame" data-yt="WGZ9xWipHys" aria-label="播放：地端 AI 護照辨識系統介紹影片">
+                                <img src="https://i.ytimg.com/vi/WGZ9xWipHys/hqdefault.jpg" alt="" loading="lazy">
+                                <span class="ib-video__play" aria-hidden="true"></span>
+                            </button>
+                        </figure>
+                        <span class="project-tag" style="align-self: flex-start;">Local LLM × OCR × 資料隱私</span>
+                    </div>
+
+                    <div class="project-card">
+                        <div>
+                            <div class="project-card__header">
+                                <span class="project-card__title">CNC 工廠數位孿生</span>
+                                <span class="badge-status badge-active">智慧製造 · 3D</span>
+                            </div>
+                            <div class="project-meta">
+                                <span><i class='bx bx-cube'></i> 看得見，才管得好</span>
+                            </div>
+                            <p class="project-desc">
+                                把 CNC 廠區搬進瀏覽器：3D 即時呈現每台機台的狀態、用電與碳排，搭配電力圖層、碳排圖層與情境模擬（雲層遮蔽、機台故障），下一步以 IoT Gateway 串接真實產線。
+                            </p>
+                        </div>
+                        <figure class="ib-video project-video lab2__mp4">
+                            <video controls playsinline preload="none" poster="assets/img/cnc-digital-twin-poster.jpg" aria-label="CNC 工廠數位孿生介紹影片">
+                                <source src="assets/video/cnc-digital-twin.mp4" type="video/mp4">
+                            </video>
+                        </figure>
+                        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem;">
+                            <span class="project-tag">Digital Twin × 能源 × 碳排</span>
+                            <a href="https://cnc-factory-twin.elvischen.chatgpt.site" target="_blank" rel="noopener" class="home__button" style="padding: .35rem .8rem; font-size: .8rem; border-radius: 4px;">開啟互動展示 ↗</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div>
+                            <div class="project-card__header">
+                                <span class="project-card__title">地端 LLM × ERP：中小企業的地端 AI 助理</span>
+                                <span class="badge-status badge-active">老師自研</span>
+                            </div>
+                            <div class="project-meta">
+                                <span><i class='bx bx-shield-quarter'></i> 資料不出公司，用中文問 ERP 與文件</span>
+                            </div>
+                            <p class="project-desc">
+                                在一台筆電上執行地端大型語言模型，串接 ERP 與合約、SOP 等內部文件。問數字得到結論、表格與圖表，問文件得到條列答案並附檔名與頁碼；數字由既定查詢程式產生，AI 只負責理解問題與說明結果，每週一另有呆滯庫存與缺料預警。<small>（PoC 示範・模擬資料）</small>
+                            </p>
+                        </div>
+                        <figure class="ib-video project-video lab2__mp4 lab2__mp4--v">
+                            <video controls playsinline preload="none" poster="assets/img/local-llm-erp-poster.jpg" aria-label="地端 LLM × ERP 介紹影片（直式 56 秒）">
+                                <source src="assets/video/local-llm-erp-intro.mp4" type="video/mp4">
+                            </video>
+                        </figure>
+                        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem;">
+                            <span class="project-tag">地端 AI × ERP × RAG</span>
+                            <a href="index.html#business" class="home__button" style="padding: .35rem .8rem; font-size: .8rem; border-radius: 4px;">企業導入洽詢 →</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div>
+                            <div class="project-card__header">
+                                <span class="project-card__title">Data Atoms：互動資料探索工作台</span>
+                                <span class="badge-status badge-active">老師自研</span>
+                            </div>
+                            <div class="project-meta">
+                                <span><i class='bx bx-bar-chart-alt-2'></i> 拖曳欄位就出圖，資料不出電腦</span>
+                            </div>
+                            <p class="project-desc">
+                                PyGWalker 式的網頁工作台：上傳 CSV、Excel、JSON，或用內建的日本 e-Stat 47 都道府縣資料，拖曳欄位即可產生 10 種圖表，並可做欄位分類與匯出。全部在瀏覽器裡運算，搭配資料分析課程使用。
+                            </p>
+                        </div>
+                        <figure class="ib-video project-video lab2__mp4 lab2__mp4--v">
+                            <video controls playsinline preload="none" poster="assets/img/data-atoms-poster.jpg" aria-label="Data Atoms 介紹影片（直式 39 秒）">
+                                <source src="assets/video/data-atoms-intro.mp4" type="video/mp4">
+                            </video>
+                        </figure>
+                        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem;">
+                            <span class="project-tag">資料視覺化 × 教學</span>
+                            <a href="data-atoms/" target="_blank" rel="noopener" class="home__button" style="padding: .35rem .8rem; font-size: .8rem; border-radius: 4px;">開啟 Data Atoms ↗</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div>
+                            <div class="project-card__header">
+                                <span class="project-card__title">國貿實戰學院（含展流 Expo Flow）</span>
+                                <span class="badge-status badge-active">師生共製</span>
+                            </div>
+                            <div class="project-meta">
+                                <span><i class='bx bx-group'></i> 佈展前先在螢幕上演練動線</span>
+                            </div>
+                            <p class="project-desc">
+                                從展場找買家、巷口商店看顧客、裝箱算貨櫃，到接單後的報價談判，四個模擬器串成一筆完整生意。展流讓學生親手蓋出展場、模擬人潮與排隊，同一批訪客跑不同擺法再比較分數與改善方向。
+                            </p>
+                        </div>
+                        <figure class="ib-video project-video lab2__mp4">
+                            <video controls playsinline preload="none" poster="assets/img/trade-academy-poster.jpg" aria-label="國貿實戰學院宣傳影片">
+                                <source src="assets/video/trade-academy-promo.mp4" type="video/mp4">
+                            </video>
+                        </figure>
+                        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem;">
+                            <span class="project-tag">人流模擬 × 展場設計 × 教學</span>
+                            <span style="display:flex;gap:.4rem;flex-wrap:wrap;"><a href="https://nutcelvischen-jpg.github.io/trade-retail-lab/expo/" target="_blank" rel="noopener" class="home__button" style="padding: .35rem .8rem; font-size: .8rem; border-radius: 4px;">開啟試用 ↗</a><a href="https://nutcelvischen-jpg.github.io/trade-retail-lab/" target="_blank" rel="noopener" class="home__button home__button--ghost" style="padding: .35rem .8rem; font-size: .8rem; border-radius: 4px;">國貿實戰學院 ↗</a></span>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div>
+                            <div class="project-card__header">
+                                <span class="project-card__title">「問」臺中科大校園小幫手</span>
+                                <span class="badge-status badge-active">老師自研</span>
+                            </div>
+                            <div class="project-meta">
+                                <span><i class='bx bx-message-rounded-dots'></i> 要去哪裡？要做什麼事？問就對了</span>
+                            </div>
+                            <p class="project-desc">
+                                給新生、外籍生與訪客的校園問答小幫手：用一句話問學貸、停車證、假單、簽證要去哪裡辦，回答地點與流程，並連到 3D 校園導覽帶路。只回答校園地點、辦事流程與地圖，規定以各單位官網為準（測試中）。
+                            </p>
+                        </div>
+                        <a href="campus/ask/" class="campus-thumb" aria-label="開啟「問」臺中科大校園小幫手"><img src="assets/img/campus-ask-poster.jpg" alt="「問」臺中科大校園小幫手畫面" loading="lazy" width="1280" height="720"></a>
+                        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem;">
+                            <span class="project-tag">AI 問答 × 校園服務 × RAG</span>
+                            <span style="display:flex;gap:.4rem;flex-wrap:wrap;">
+                                <a href="campus/ask/" class="home__button" style="padding: .35rem .8rem; font-size: .8rem; border-radius: 4px;">開始問 →</a>
+                                <a href="campus/" class="home__button home__button--ghost" style="padding: .35rem .8rem; font-size: .8rem; border-radius: 4px;">3D 導覽</a>
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div>
+                            <div class="project-card__header">
+                                <span class="project-card__title">臺中科大三民校區 3D 校園導覽</span>
+                                <span class="badge-status badge-active">老師自研</span>
+                            </div>
+                            <div class="project-meta">
+                                <span><i class='bx bx-map-alt'></i> 新生、訪客與外籍生的校園地圖</span>
+                            </div>
+                            <p class="project-desc">
+                                立體鳥瞰、配置平面與角色步行三種視角，點選大樓就畫出步行路線並「跟我走」。輸入教室編號（例如 3201）直接找到大樓與樓層，中英雙語、手機可用，另有鉛筆手繪風格。
+                            </p>
+                        </div>
+                        <a href="campus/" class="campus-thumb" aria-label="開啟 3D 校園導覽"><img src="assets/img/campus-tour-poster.jpg" alt="臺中科大三民校區 3D 校園導覽畫面" loading="lazy" width="1280" height="720"></a>
+                        <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem;">
+                            <span class="project-tag">three.js × 校園導航 × 雙語</span>
+                            <span style="display:flex;gap:.4rem;flex-wrap:wrap;">
+                                <a href="campus/" class="home__button" style="padding: .35rem .8rem; font-size: .8rem; border-radius: 4px;">開啟 3D 導覽 →</a>
+                                <a href="campus/sketch.html" class="home__button home__button--ghost" style="padding: .35rem .8rem; font-size: .8rem; border-radius: 4px;">手繪版</a>
+                            </span>
+                        </div>
+                    </div>
+
+                    <div class="project-card">
+                        <div>
+                            <div class="project-card__header">
+                                <span class="project-card__title">國貿與商管 AI 職涯實證導航</span>
+                                <span class="badge-status badge-active">互動研究網站</span>
+                            </div>
+                            <div class="project-meta">
+                                <span><i class='bx bx-briefcase'></i> 5,286 筆非技術職缺計量研究</span>
+                            </div>
+                            <p class="project-desc">
+                                以 104 人力銀行 5,286 筆國貿與商管職缺（AI 相關 2,607 筆、非 AI 2,679 筆），比較 AI 技能對起薪、高薪面議機會與資深薪資天花板的影響；含地區與產業薪資溢價分析、技能自評與薪資試算工具。
+                            </p>
+                        </div>
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 0.5rem; flex-wrap: wrap; gap: 0.5rem;">
+                            <span class="project-tag">勞動市場 × AI 技能溢價</span>
+                            <a href="https://nutc-ib-ai-jobs.netlify.app/" target="_blank" rel="noopener" class="home__button"
+                                style="padding: 0.35rem 0.8rem; font-size: 0.8rem; border-radius: 4px;">
+                                開啟網站 ↗
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!--===== FOOTER =====-->
+    <footer class="footer section">
+        <div class="footer__container bd-grid">
+            <div class="footer__data">
+                <h2 class="footer__title">Dr. Chun-Chih Chen (陳俊智 博士)</h2>
+            </div>
+
+            <div class="footer__data">
+                <h2 class="footer__title">網站導覽</h2>
+                <ul>
+                    <li><a href="index.html" class="footer__link">首頁</a></li>
+                    <li><a href="publications.html" class="footer__link">著作論文</a></li>
+                    <li><a href="projects.html" class="footer__link">產學專案</a></li>
+                    <li><a href="awards.html" class="footer__link">榮譽獲獎</a></li>
+                    <li><a href="analytics.html" class="footer__link">數據分析</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="footer__copy">&copy; 2026 Chen. All rights reserved.</p>
+    </footer>
+
+    <!--===== SCROLL REVEAL =====-->
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <!--===== MAIN JS =====-->
+    <script src="assets/js/main.js?v=10.9"></script>
+</body>
+
+</html>

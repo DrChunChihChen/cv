@@ -1,0 +1,1111 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Chun-Chih Chen (陳俊智 博士) | 個人學術與科研成果網</title>
+    <meta name="description" content="陳俊智博士（Chen）個人學術網頁：專注於永續淨零經濟、量化決策模型、智慧製造排程、AI Agent 與自動化工作流應用。">
+    <meta name="author" content="Dr. Chun-Chih Chen (Chen)">
+    <meta name="keywords" content="陳俊智, Chen, 智慧商務, 多代理人, 永續淨零, AI Agent, Supply Chain">
+
+    <!-- Open Graph / Facebook / LINE -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://drchunchihchen.github.io/cv/">
+    <meta property="og:title" content="Dr. Chun-Chih Chen (陳俊智 博士) | 個人學術與科研成果網">
+    <meta property="og:description" content="智慧商務多代理人實驗室（ICMA Lab）主持人：專注於永續淨零經濟、量化決策模型、智慧製造排程與 AI Agent 應用。">
+    <meta property="og:image" content="https://drchunchihchen.github.io/cv/assets/img/icma_poster_editorial_light.png">
+
+    <!-- Twitter Cards -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://drchunchihchen.github.io/cv/">
+    <meta name="twitter:title" content="Dr. Chun-Chih Chen (陳俊智 博士) | 個人學術與科研成果網">
+    <meta name="twitter:description" content="智慧商務多代理人實驗室（ICMA Lab）主持人：專注於永續淨零經濟、量化決策模型、智慧製造排程與 AI Agent 應用。">
+    <meta name="twitter:image" content="https://drchunchihchen.github.io/cv/assets/img/icma_poster_editorial_light.png">
+
+    <link rel="canonical" href="https://drchunchihchen.github.io/cv/">
+    <link rel="alternate" hreflang="zh-Hant" href="https://drchunchihchen.github.io/cv/">
+    <link rel="alternate" hreflang="en" href="https://drchunchihchen.github.io/cv/en.html">
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Chun-Chih Chen",
+  "alternateName": [
+    "陳俊智",
+    "Chen"
+  ],
+  "honorificPrefix": "Dr.",
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "National Yang Ming Chiao Tung University (國立陽明交通大學)"
+  },
+  "url": "https://drchunchihchen.github.io/cv/",
+  "knowsAbout": [
+    "Circular economy",
+    "Ecological footprint",
+    "Energy economics",
+    "Decoupling analysis",
+    "AI agents",
+    "Multi-agent systems",
+    "Supply chain management",
+    "Carbon accounting (ISO 14064)"
+  ]
+}
+    </script>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg?v=3">
+    <link rel="alternate icon" href="favicon.ico">
+
+    <!-- ===== CSS ===== -->
+    <link rel="stylesheet" href="assets/css/styles.css?v=10.9">
+
+    <!-- ===== BOX ICONS ===== -->
+    <link href='https://cdn.jsdelivr.net/npm/boxicons@2.0.5/css/boxicons.min.css' rel='stylesheet'>
+
+    <style>
+        .about__roles {
+            display: flex;
+            flex-direction: column;
+            gap: 0.35rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .about__role-item {
+            font-size: 0.95rem;
+            color: #4a5568;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        .about__role-item i {
+            color: var(--first-color);
+            font-size: 1.1rem;
+        }
+
+        .hero__badges {
+            display: flex;
+            gap: 0.6rem;
+            flex-wrap: wrap;
+            margin-top: 1rem;
+        }
+
+        .hero__badge-item {
+            background: rgba(108, 99, 255, 0.1);
+            color: var(--first-color);
+            padding: 0.3rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.3rem;
+        }
+
+        .stat-grid {
+            display: grid;
+            grid-template-columns: repeat(4, minmax(0, 1fr));
+            gap: 0.85rem;
+            margin: 1.5rem 0;
+        }
+
+        @media (max-width: 992px) {
+            .stat-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+        }
+
+        .stat-card {
+            background: #fff;
+            padding: 0.85rem 0.4rem;
+            border-radius: 0.5rem;
+            border: 1px solid #edf2f7;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 84px;
+        }
+
+        .stat-card h3 {
+            color: var(--first-color);
+            font-size: clamp(1rem, 1.25vw, 1.22rem);
+            margin-bottom: 0.25rem;
+            white-space: nowrap !important;
+            word-break: keep-all !important;
+            letter-spacing: -0.02em;
+            line-height: 1.2;
+        }
+
+        .stat-card p {
+            font-size: clamp(0.7rem, 0.82vw, 0.76rem);
+            color: #718096;
+            margin: 0;
+            line-height: 1.35;
+            word-break: break-word;
+            white-space: normal;
+            text-align: center;
+        }
+
+        .partner-badge {
+            background: #ffffff;
+            border: 1px solid #cbd5e1;
+            color: #334155;
+            padding: 0.3rem 0.75rem;
+            border-radius: 20px;
+            font-size: 0.82rem;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 0.35rem;
+            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+            transition: all 0.2s ease;
+        }
+
+        .partner-badge:hover {
+            border-color: var(--first-color);
+            color: var(--first-color);
+            transform: translateY(-1px);
+        }
+
+        /* ===== LAB SHOWCASE CARD ===== */
+        .lab-showcase-card {
+            background: #ffffff;
+            border: 1px solid #e2e8f0;
+            border-radius: 1.25rem;
+            box-shadow: 0 10px 30px -5px rgba(15, 23, 42, 0.06);
+            overflow: hidden;
+            display: grid;
+            grid-template-columns: 1fr 1.15fr;
+            align-items: center;
+            gap: 2.25rem;
+            padding: 2.25rem;
+        }
+
+        .lab-poster-wrap {
+            position: relative;
+            border-radius: 0.85rem;
+            overflow: hidden;
+            box-shadow: 0 8px 24px -4px rgba(15, 23, 42, 0.12);
+            border: 1px solid #e2e8f0;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: block;
+            text-decoration: none;
+        }
+
+        .lab-poster-wrap:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 16px 36px -6px rgba(15, 23, 42, 0.18);
+        }
+
+        .lab-poster-img {
+            width: 100%;
+            height: auto;
+            display: block;
+            aspect-ratio: 4 / 5;
+            object-fit: cover;
+        }
+
+        .poster-badge-hover {
+            position: absolute;
+            bottom: 12px;
+            right: 12px;
+            background: rgba(15, 23, 42, 0.85);
+            backdrop-filter: blur(8px);
+            color: #ffffff;
+            font-size: 0.75rem;
+            font-weight: 600;
+            padding: 5px 10px;
+            border-radius: 6px;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            opacity: 0.9;
+        }
+
+        .lab-info-col {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 1.15rem;
+        }
+
+        .lab-meta-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            background: rgba(37, 99, 235, 0.08);
+            border: 1px solid rgba(37, 99, 235, 0.2);
+            color: #1d4ed8;
+            padding: 0.3rem 0.85rem;
+            border-radius: 20px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            width: fit-content;
+        }
+
+        .lab-headline {
+            font-size: 1.6rem;
+            font-weight: 800;
+            color: #0f172a;
+            line-height: 1.3;
+        }
+
+        .lab-slogan {
+            font-size: 1.12rem;
+            font-weight: 700;
+            color: #2563eb;
+            line-height: 1.45;
+            margin-top: 0.25rem;
+        }
+
+        .lab-desc {
+            color: #475569;
+            font-size: 0.95rem;
+            line-height: 1.65;
+            margin: 0;
+        }
+
+        .lab-compute-bar {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            background: #f0fdf4;
+            border: 1px solid #bbf7d0;
+            padding: 0.65rem 1rem;
+            border-radius: 0.75rem;
+        }
+
+        .compute-icon {
+            font-size: 1.35rem;
+            color: #16a34a;
+            flex-shrink: 0;
+        }
+
+        .compute-text {
+            font-size: 0.88rem;
+            font-weight: 700;
+            color: #15803d;
+        }
+
+        .compute-sub {
+            font-size: 0.76rem;
+            color: #4b5563;
+            display: block;
+        }
+
+        .lab-recruitment-box {
+            background: #fffbeb;
+            border: 1px solid #fef3c7;
+            border-left: 4px solid #f59e0b;
+            padding: 0.85rem 1.1rem;
+            border-radius: 0.6rem;
+            font-size: 0.92rem;
+            color: #92400e;
+            line-height: 1.5;
+        }
+
+        .lab-recruitment-box strong {
+            color: #b45309;
+        }
+
+        .lab-action-row {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.75rem;
+            margin-top: 0.25rem;
+        }
+
+        .lab-btn-primary {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: #0f172a;
+            color: #ffffff;
+            padding: 0.65rem 1.3rem;
+            border-radius: 0.65rem;
+            font-size: 0.88rem;
+            font-weight: 700;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+
+        .lab-btn-primary:hover {
+            background: #2563eb;
+            color: #ffffff;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 14px rgba(37, 99, 235, 0.3);
+        }
+
+        .lab-btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: #ffffff;
+            color: #334155;
+            border: 1px solid #cbd5e1;
+            padding: 0.65rem 1.15rem;
+            border-radius: 0.65rem;
+            font-size: 0.88rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.2s ease;
+        }
+
+        .lab-btn-secondary:hover {
+            background: #f8fafc;
+            border-color: #94a3b8;
+            color: #0f172a;
+        }
+
+        @media screen and (max-width: 768px) {
+            .lab-showcase-card {
+                grid-template-columns: 1fr;
+                padding: 1.5rem 1.25rem;
+                gap: 1.5rem;
+            }
+            .lab-headline {
+                font-size: 1.35rem;
+            }
+            .lab-slogan {
+                font-size: 1.02rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!--===== HEADER =====-->
+    <header class="l-header">
+        <div id="scrollProgress" class="scroll-progress-bar"></div>
+        <div class="nav__backdrop" id="nav-backdrop"></div>
+        <nav class="nav bd-grid">
+            <div>
+                <a href="#" class="nav__logo">Chen</a>
+            </div>
+
+            <div class="nav__menu" id="nav-menu">
+                <div class="nav__header-mobile">
+                    <span class="nav__header-title"><i class='bx bx-compass'></i> 網站導覽</span>
+                    <i class='bx bx-x nav__close' id="nav-close"></i>
+                </div>
+
+                <ul class="nav__list">
+                    <li class="nav__item">
+                        <a href="#business" class="nav__link">
+                            <span class="nav__link-content"><i class='bx bx-briefcase'></i> <span class="nav__link-text-zh">企業合作 </span><span class="nav__link-text-en">Business</span></span>
+                        </a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="#laboratory" class="nav__link">
+                            <span class="nav__link-content"><i class='bx bx-brain'></i> <span class="nav__link-text-zh">實驗室 </span><span class="nav__link-text-en">Lab</span></span>
+                        </a>
+                    </li>
+                    <li class="nav__item nav__item--drop">
+                        <a href="publications.html" class="nav__link">
+                            <span class="nav__link-content"><i class='bx bx-book-open'></i> <span class="nav__link-text-zh">研究成果 ▾</span><span class="nav__link-text-en">Research</span></span>
+                        </a>
+                        <ul class="nav__sub"><li><a href="publications.html" class="nav__sublink">著作論文 Publications</a></li><li><a href="projects.html" class="nav__sublink">產學專案 Projects</a></li><li><a href="talks.html" class="nav__sublink">演講 Talks</a></li><li><a href="analytics.html" class="nav__sublink">數據分析 Analytics</a></li></ul>
+                    </li>
+                    <li class="nav__item">
+                        <a href="teaching.html" class="nav__link">
+                            <span class="nav__link-content"><i class='bx bx-chalkboard'></i> <span class="nav__link-text-zh">教學資源 </span><span class="nav__link-text-en">Teaching</span></span>
+                        </a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="awards.html" class="nav__link">
+                            <span class="nav__link-content"><i class='bx bx-trophy'></i> <span class="nav__link-text-zh">榮譽獲獎 </span><span class="nav__link-text-en">Awards</span></span>
+                        </a>
+                    </li>
+                    <li class="nav__item">
+                        <a href="en.html" class="nav__link nav__lang" lang="en" hreflang="en">
+                            <span class="nav__link-content"><i class='bx bx-globe'></i> EN</span>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="nav__toggle" id="nav-toggle">
+                <i class='bx bx-menu'></i>
+            </div>
+        </nav>
+    </header>
+
+    <main class="l-main">
+        <!--===== HOME =====-->
+        <section class="home" id="home">
+            <div class="home__container bd-grid">
+                <div class="home__data">
+                    <span class="hero__eyebrow">👋 Hi, I'm Chen</span>
+                    <h1 class="hero__title">陳俊智 <span class="hero__title-accent">博士</span></h1>
+                    <p class="hero__tagline">用 <span class="hero__hl">AI</span> 探索商業的無限可能！</p>
+
+                    <div class="hero__stats">
+                        <a href="publications.html" class="hero__stat hero__stat--purple">
+                            <strong data-count="12">12</strong><span>SCI/SSCI 論文</span>
+                        </a>
+                        <a href="publications.html" class="hero__stat hero__stat--sky">
+                            <strong data-count="400" data-suffix="+">400+</strong><span>論文被引用</span>
+                        </a>
+                        <a href="projects.html" class="hero__stat hero__stat--mint">
+                            <strong data-count="15" data-suffix="+">15+</strong><span>研究與產學計畫</span>
+                        </a>
+                        <a href="awards.html" class="hero__stat hero__stat--sun">
+                            <strong data-count="3">3</strong><span>全國冠軍指導</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero__photo hero__photo--chibi">
+                    <img src="assets/img/chibi.svg" alt="陳俊智 Q 版頭像，黑色高領與牛仔褲" width="280" height="530">
+                    <span class="hero__tag hero__tag--1">🤖 AI Agent 自動化</span>
+                    <span class="hero__tag hero__tag--2">🌏 國貿 × AI</span>
+                    <span class="hero__tag hero__tag--3">🌱 淨零 × 碳盤查</span>
+                </div>
+            </div>
+        </section>
+
+        <!--===== ABOUT =====-->
+        <section class="about section" id="about">
+            <h2 class="section-title">簡介<small>Profile</small></h2>
+
+            <div class="about__container bd-grid">
+                <div class="about__body">
+                    <h2 class="about__subtitle">Dr. Chun-Chih Chen <span class="about__zh">陳俊智 博士</span></h2>
+                    <p class="about__lead">利用智慧技術的分析能力，為環境資源經濟與企業營運的重大議題，建立量化的決策模型。</p>
+
+                    <h3 class="about__h3">經歷</h3>
+                    <ol class="tl">
+                        <li class="tl__item">
+                            <span class="tl__date">2024.08 – 迄今</span>
+                            <span class="tl__what"><strong>智慧商務多代理人實驗室 主持人</strong></span>
+                        </li>
+                        <li class="tl__item tl__item--sky">
+                            <span class="tl__date">2022.12 – 2025.12</span>
+                            <span class="tl__what"><strong>台灣康寧 (Corning Taiwan)</strong> 供應鏈數位轉型顧問工程師（專案已結案）</span>
+                        </li>
+                        <li class="tl__item tl__item--sky">
+                            <span class="tl__date">2020.08 – 迄今</span>
+                            <span class="tl__what"><strong><a href="https://impacts.cloud/index.html" target="_blank">快思 (CRIS)</a></strong> 人工智慧顧問工程師（長期產學合作）</span>
+                        </li>
+                        <li class="tl__item tl__item--pink">
+                            <span class="tl__date">2020.08 – 2022.07</span>
+                            <span class="tl__what"><strong>東海大學 校務研究中心</strong> 博士後研究員</span>
+                        </li>
+                        <li class="tl__item tl__item--pink">
+                            <span class="tl__date">2020</span>
+                            <span class="tl__what"><strong>國立陽明交通大學 管理科學研究所</strong> 博士 · 曾任美國北卡羅來納州立大學 (NCSU) 訪問學者</span>
+                        </li>
+                    </ol>
+
+                    <h3 class="about__h3">研究領域 <small>點開看細節</small></h3>
+                    <details class="area area--green">
+                        <summary>🌱 永續淨零與企業碳盤查</summary>
+                        <p>主持<strong>國科會專題</strong>（CE-EF 生態足跡關聯模型與脫鉤戰略）；執行工研院與製造業（世聚、寶暉等）<strong>ISO 14064 企業碳盤查輔導專案</strong>；推動 USR「<a href="https://drchunchihchen.github.io/xiaobantian-carbon-tourism/#videos" target="_blank" style="color: #047857; font-weight: 600;">小半天低碳漫遊與碳盤查實務</a>」；並自研<strong>「你說的算」敏捷碳盤查/足跡軟體</strong>。</p>
+                    </details>
+                    <details class="area area--sky">
+                        <summary>🤖 智慧製造與 AI Agent 自動化</summary>
+                        <p>專精生產排程優化、MRP 演算法與<strong>生成式 AI Agent 協同架構（n8n / LLM API 企業工作流自動化）</strong>。深耕<strong>台灣康寧產學、快思 (CRIS)</strong> 與工研院 AI 雙軌轉型計畫；自主研發<strong>「HelloIR」智慧決策平台</strong>。</p>
+                    </details>
+
+                    <h3 class="about__h3">產學合作夥伴</h3>
+                    <div class="chips"><span class="chip">台灣康寧</span><span class="chip"><a href="https://impacts.cloud/index.html" target="_blank">快思 (CRIS)</a></span><span class="chip">丞桀有限公司</span><span class="chip">寶暉有限公司</span><span class="chip">世聚</span><span class="chip">海峰機械</span><span class="chip">哈伯精密</span></div>
+                </div>
+            </div>
+        </section>
+
+        <!--===== SKILLS =====-->
+        <section class="skills section" id="skills">
+            <h2 class="section-title">專長與證照<small>Skills & Expertise</small></h2>
+
+            <div class="skills__container skills__grid bd-grid">
+                <!-- Skill Groups -->
+                <div class="skills__group">
+                    <h3 class="skills__subtitle">AI 應用與自動化<small>AI & Automation</small></h3>
+                    <div class="skills__data">
+                        <span class="skills__name">n8n / Make 自動化工作流</span>
+                        <span class="skills__name">AI Agents 多代理人設計</span>
+                        <span class="skills__name">OpenClaw / Hermes / Pi 開源 Agent</span>
+                        <span class="skills__name">RAG 檢索增強生成</span>
+                        <span class="skills__name">LLM API 串接</span>
+                        <span class="skills__name">地端 AI (Local AI)</span>
+                        <span class="skills__name">Dify / Flowise 知識庫</span>
+                    </div>
+                </div>
+                <div class="skills__group">
+                    <h3 class="skills__subtitle">專業證照<small>Certifications</small></h3>
+                    <div class="skills__data">
+                        <span class="skills__name">iPAS AI 應用規劃師</span>
+                        <span class="skills__name">iPAS 淨零碳管理師</span>
+                        <span class="skills__name">ISO 14064-1 主任查證員</span>
+                    </div>
+                </div>
+                <div class="skills__group">
+                    <h3 class="skills__subtitle">數據分析與建模<small>Analytics & Modeling</small></h3>
+                    <div class="skills__data">
+                        <span class="skills__name">Python / R / SQL</span>
+                        <span class="skills__name">System Dynamics</span>
+                        <span class="skills__name">Tableau</span>
+                        <span class="skills__name">Machine Learning / 啟發式演算法</span>
+                    </div>
+                </div>
+                <div class="skills__group">
+                    <h3 class="skills__subtitle">永續與能源經濟<small>Sustainability & Economics</small></h3>
+                    <div class="skills__data">
+                        <span class="skills__name">Ecological Footprint</span>
+                        <span class="skills__name">Circular Economy</span>
+                        <span class="skills__name">Energy Economics</span>
+                        <span class="skills__name">Decoupling Analysis</span>
+                        <span class="skills__name">Panel Cointegration</span>
+                        <span class="skills__name">ISO 14064 碳盤查</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--===== LABORATORY =====-->
+        <section class="section bd-grid" id="laboratory" style="padding-top: 2rem;">
+            <h2 class="section-title">智慧商務多代理人實驗室<small>ICMA Lab · Intelligent Commerce &amp; Multi-Agent Systems</small></h2>
+
+            <div class="lab2">
+                <div class="lab2__head">
+                    <span class="lab2__hot">🔥 國貿系最多 Token 的實驗室</span>
+                    <p class="lab2__slogan">「你有點子，老師有 Token！」</p>
+                    <p class="lab2__desc">多代理人 × 智慧商務，<span class="nw">培養<strong>國貿＋AI 前進部署工程師（FDE）</strong></span></p>
+                </div>
+
+                <div class="lab2__rule">
+            <figure class="lab2__quote">
+                <blockquote>
+                    <p class="lab2__quote-zh">「解決重要問題的瓶頸，幾乎從來不是聰明才智，而是與現實反覆接觸。」</p>
+                </blockquote>
+                <figcaption>— <a href="https://x.com/fchollet/status/2110377155079385477" target="_blank" rel="noopener">François Chollet</a></figcaption>
+            </figure>
+                    <span class="lab2__rule-tag">技職實作精神</span>
+                    <p class="lab2__rule-title">用比賽與作品，取代文字專題</p>
+                    <div class="lab2__rule-eq" aria-label="參與競賽 2 次，加上產出作品，即完成專題">
+                        <span class="lab2__rule-item"><strong>參與競賽 2 次</strong></span>
+                        <span class="lab2__rule-op" aria-hidden="true">＋</span>
+                        <span class="lab2__rule-item"><strong>產出一件作品</strong></span>
+                        <span class="lab2__rule-op" aria-hidden="true">＝</span>
+                        <span class="lab2__rule-item lab2__rule-item--done"><strong>完成專題</strong></span>
+                    </div>
+                    <p class="lab2__rule-note">不寫厚報告，作品直接進履歷。</p>
+                </div>
+
+                <figure class="lab2__video">
+                    <video controls playsinline preload="none" poster="assets/img/icma-lab-promo-poster.jpg">
+                        <source src="assets/video/icma-lab-promo.mp4" type="video/mp4">
+                        你的瀏覽器不支援影片播放，<a href="assets/video/icma-lab-promo.mp4">下載影片</a>。
+                    </video>
+                    <figcaption>30 秒認識 ICMA Lab：六個跨境電商 AI Agent 接力完成一筆訂單</figcaption>
+                </figure>
+
+                <div class="lab2__tiles">
+                    <div class="lab2__tile lab2__tile--sky">
+                        <h4>AI 代理人團隊分工</h4>
+                        <p>Multi-Agent AI：讓多個專門代理人互相協作，完成市場情報、定價等複合任務。</p>
+                    </div>
+                    <div class="lab2__tile lab2__tile--purple">
+                        <h4>智慧商務數據決策</h4>
+                        <p>Smart Commerce：把銷售、市場與供應鏈數據轉成可執行的商務決策。</p>
+                    </div>
+                    <div class="lab2__tile lab2__tile--green">
+                        <h4>企業流程全自動化</h4>
+                        <p>Workflow Automation：用 n8n / Make 串接日常作業，打造 24 小時運轉的工作流。</p>
+                    </div>
+                </div>
+
+                <div class="lab2__compute">
+                    <span class="lab2__chip">⚡</span>
+                    <div>
+                        <strong>NVIDIA DGX × 3 算力中心（Token 吃到飽）</strong>
+                        <span>支撐大規模多代理人模擬、大語言模型微調與高頻商務決策</span>
+                    </div>
+                </div>
+
+                <div class="lab2__works">
+                    <div class="lab2__works-bar">
+                        <span class="lab2__work-label">🛠️ 實驗室作品</span>
+                        <div class="lab2__tabs" role="tablist" aria-label="實驗室作品">
+                            <button type="button" role="tab" class="lab2__tab" aria-controls="work-7" aria-selected="true">🏆 址南針</button>
+                            <button type="button" role="tab" class="lab2__tab" aria-controls="work-8" aria-selected="false">地端 LLM</button>
+                            <button type="button" role="tab" class="lab2__tab" aria-controls="work-9" aria-selected="false">Data Atoms</button>
+                            <button type="button" role="tab" class="lab2__tab" aria-controls="work-10" aria-selected="false">問・臺中科大</button>
+                            <button type="button" role="tab" class="lab2__tab" aria-controls="work-4" aria-selected="false">實戰學院</button>
+                            <button type="button" role="tab" class="lab2__tab" aria-controls="work-0" aria-selected="false">你說的算</button>
+                            <button type="button" role="tab" class="lab2__tab" aria-controls="work-1" aria-selected="false">HelloIR</button>
+                            <button type="button" role="tab" class="lab2__tab" aria-controls="work-2" aria-selected="false">宅護照</button>
+                            <button type="button" role="tab" class="lab2__tab" aria-controls="work-3" aria-selected="false">數位孿生</button>
+                            <button type="button" role="tab" class="lab2__tab" aria-controls="work-5" aria-selected="false">職涯導航</button>
+                            <button type="button" role="tab" class="lab2__tab" aria-controls="work-6" aria-selected="false">TradeDNA</button>
+                        </div>
+                    </div>
+                    <div class="lab2__work" id="work-8" role="tabpanel" aria-label="地端 LLM × ERP" hidden>
+                        <div class="lab2__work-head">
+                            <h3>地端 LLM × ERP｜中小企業的地端 AI 助理 <span class="lab2__kind lab2__kind--teacher">老師自研</span></h3>
+                            <p class="lab2__work-tagline">你的資料，留在你家 · 用中文問 ERP 數字、合約與 SOP</p>
+                        </div>
+                        <figure class="lab2__work-video lab2__mp4 lab2__mp4--v">
+                            <video controls playsinline preload="none" poster="assets/img/local-llm-erp-poster.jpg" aria-label="地端 LLM × ERP 介紹影片（直式 56 秒）">
+                                <source src="assets/video/local-llm-erp-intro.mp4" type="video/mp4">
+                            </video>
+                        </figure>
+                        <div class="lab2__work-body">
+                            <p>在一台筆電上執行地端大型語言模型，串接公司 ERP 與內部文件，資料不必送上雲端。老闆用一句中文就能得到答案，而且每個答案都附上證據。</p>
+                            <ul>
+                                <li><strong>問數字</strong>：「今年毛利跟去年同期比怎樣？」→ 結論、表格、圖表與查詢語法</li>
+                                <li><strong>問文件</strong>：合約、SOP、規章，條列回答並附檔名與頁碼</li>
+                                <li><strong>數字可信</strong>：由既定查詢程式產生，AI 只負責理解問題與說明結果；儀表板、報表、問答三個入口數字一致</li>
+                                <li><strong>主動預警</strong>：每週一自動整理呆滯庫存與缺料清單</li>
+                            </ul>
+                            <a href="#business" class="lab2__demo">🏢 想在公司導入？預約免費諮詢 →</a>
+                            <p class="lab2__work-en">PoC 示範・模擬資料</p>
+                        </div>
+                    </div>
+                    <div class="lab2__work" id="work-9" role="tabpanel" aria-label="Data Atoms" hidden>
+                        <div class="lab2__work-head">
+                            <h3>Data Atoms｜互動資料探索工作台 <span class="lab2__kind lab2__kind--teacher">老師自研</span></h3>
+                            <p class="lab2__work-tagline">把資料拆成原子 · 拖一拖就出圖，資料留在你的電腦</p>
+                        </div>
+                        <figure class="lab2__work-video lab2__mp4 lab2__mp4--v">
+                            <video controls playsinline preload="none" poster="assets/img/data-atoms-poster.jpg" aria-label="Data Atoms 介紹影片（直式 39 秒）">
+                                <source src="assets/video/data-atoms-intro.mp4" type="video/mp4">
+                            </video>
+                        </figure>
+                        <div class="lab2__work-body">
+                            <p>像 Tableau、PyGWalker 一樣拖曳欄位就出圖。上傳自己的 CSV、Excel、JSON，或用內建的日本 e-Stat 47 都道府縣人口資料練習；全部在瀏覽器裡運算，不必上傳資料，也不用寫程式。</p>
+                            <a href="data-atoms/" target="_blank" rel="noopener" class="lab2__demo">📊 開啟 Data Atoms ↗</a>
+                            <ul>
+                                <li>10 種圖表原子：長條、折線、雙軸、地圖、盒鬚、矩形樹圖、散佈、圓餅等</li>
+                                <li>17 領域指標庫，自選變數與年份</li>
+                                <li>欄位微調與分類，一鍵匯出圖表與 CSV</li>
+                                <li>搭配資料分析課程：工作流、e-Stat API 申請與研究指南</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="lab2__work" id="work-10" role="tabpanel" aria-label="問・臺中科大" hidden>
+                        <div class="lab2__work-head">
+                            <h3>「問」臺中科大校園小幫手 <span class="lab2__kind lab2__kind--teacher">老師自研</span></h3>
+                            <p class="lab2__work-tagline">要去哪裡？要做什麼事？問就對了。</p>
+                        </div>
+                        <a href="campus/ask/" target="_blank" rel="noopener" class="lab2__work-video campus-thumb" aria-label="開啟「問」臺中科大校園小幫手"><img src="assets/img/campus-ask-poster.jpg" alt="「問」臺中科大校園小幫手畫面" loading="lazy" width="1280" height="720"></a>
+                        <div class="lab2__work-body">
+                            <p>新生、外籍生和訪客最常卡在「這件事要去哪裡辦」。用一句話問，小幫手會回答地點與辦事流程，並可接到 3D 校園地圖帶你走過去。</p>
+                            <a href="campus/ask/" target="_blank" rel="noopener" class="lab2__demo">💬 開始問 ↗</a>
+                            <ul>
+                                <li>辦事流程：學貸、機車停車證、假單、國際生簽證……</li>
+                                <li>找地點：輸入教室編號或單位名稱，連到 <a href="campus/">3D 校園導覽</a></li>
+                                <li>只回答校園地點、辦事流程與地圖；規定以各單位官網為準</li>
+                            </ul>
+                            <p class="lab2__work-en">測試中・回答由 AI 整理，僅供參考</p>
+                        </div>
+                    </div>
+                    <div class="lab2__work" id="work-0" role="tabpanel" aria-label="你說的算" hidden>
+                        <div class="lab2__work-head">
+                            <h3>碳盤查／足跡軟體「你說的算」 <span class="lab2__kind lab2__kind--teacher">老師自研</span></h3>
+                            <p class="lab2__work-tagline">輕量化、即時運算、減碳路徑模擬</p>
+                        </div>
+                        <figure class="ib-video lab2__work-video">
+                            <button type="button" class="ib-video__frame" data-yt="epZr5-JSLLM" aria-label="播放：你說的算 軟體操作影片">
+                                <img src="https://i.ytimg.com/vi/epZr5-JSLLM/hqdefault.jpg" alt="" loading="lazy">
+                                <span class="ib-video__play" aria-hidden="true"></span>
+                            </button>
+                        </figure>
+                        <div class="lab2__work-body">
+                            <p>專為中小企業與組織設計的敏捷型碳盤查與碳足跡計算工具。</p>
+                            <ul>
+                                <li>活動數據自動換算排放量</li>
+                                <li>碳排熱點可視化分析</li>
+                                <li>減碳情境模擬</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="lab2__work" id="work-1" role="tabpanel" aria-label="HelloIR" hidden>
+                        <div class="lab2__work-head">
+                            <h3>HelloIR 智慧校務分析與決策支援平台 <span class="lab2__kind lab2__kind--teacher">老師自研</span></h3>
+                            <p class="lab2__work-tagline">巨量數據挖掘、機器學習預警、戰情決策</p>
+                        </div>
+                        <figure class="ib-video lab2__work-video">
+                            <button type="button" class="ib-video__frame" data-yt="bP8hiMcb81g" aria-label="播放：HelloIR 產品介紹影片">
+                                <img src="https://i.ytimg.com/vi/bP8hiMcb81g/hqdefault.jpg" alt="" loading="lazy">
+                                <span class="ib-video__play" aria-hidden="true"></span>
+                            </button>
+                        </figure>
+                        <div class="lab2__work-body">
+                            <p>整合高等教育巨量數據、機器學習預警演算法與動態儀表板，支援校務發展的量化決策。</p>
+                            <ul>
+                                <li>跨維度分析學生休退學風險</li>
+                                <li>機器學習預警，及早發現需要協助的學生</li>
+                                <li>動態儀表板，校務指標即時掌握</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="lab2__work" id="work-2" role="tabpanel" aria-label="宅護照" hidden>
+                        <div class="lab2__work-head">
+                            <h3>StayPass 宅護照｜地端 AI 護照辨識系統 <span class="lab2__kind lab2__kind--teacher">老師自研</span></h3>
+                            <p class="lab2__work-tagline">資料宅在你電腦裡不出門 · 實測 100 本護照，欄位正確率 98%</p>
+                        </div>
+                        <figure class="ib-video lab2__work-video">
+                            <button type="button" class="ib-video__frame" data-yt="WGZ9xWipHys" aria-label="播放：地端 AI 護照辨識系統介紹影片">
+                                <img src="https://i.ytimg.com/vi/WGZ9xWipHys/hqdefault.jpg" alt="" loading="lazy">
+                                <span class="ib-video__play" aria-hidden="true"></span>
+                            </button>
+                        </figure>
+                        <div class="lab2__work-body">
+                            <p>在本機以視覺語言模型辨識護照資料頁，影像與個資完全不離開電腦。</p>
+                            <ul>
+                                <li>地端執行，資料不外流</li>
+                                <li>ICAO 機讀碼（MRZ）檢查碼驗證＋雙引擎交叉比對</li>
+                                <li>人工確認後批次匯出 Excel，大幅減少人工輸入錯誤</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="lab2__work" id="work-3" role="tabpanel" aria-label="數位孿生" hidden>
+                        <div class="lab2__work-head">
+                            <h3>CNC 工廠數位孿生 <span class="lab2__kind lab2__kind--teacher">老師自研</span></h3>
+                            <p class="lab2__work-tagline">看得見，才管得好：把整座工廠搬進瀏覽器</p>
+                        </div>
+                        <figure class="lab2__work-video lab2__mp4">
+                            <video controls playsinline preload="none" poster="assets/img/cnc-digital-twin-poster.jpg" aria-label="CNC 工廠數位孿生介紹影片">
+                                <source src="assets/video/cnc-digital-twin.mp4" type="video/mp4">
+                            </video>
+                        </figure>
+                        <div class="lab2__work-body">
+                            <p>電費帳單只給你一個數字。數位孿生把 CNC 廠區搬進瀏覽器，用 3D 即時呈現每台機台的狀態、用電與碳排，做決策前先模擬，把風險留在螢幕上。</p>
+                            <a href="https://cnc-factory-twin.elvischen.chatgpt.site" target="_blank" rel="noopener" class="lab2__demo">🕹️ 開啟互動展示 ↗</a>
+                            <ul>
+                                <li>3D 廠區：點一下就看到單機轉速、功率、累積用電與加工進度</li>
+                                <li>電力圖層：太陽能自用、電網供電、餘電回送，電從哪來、往哪去一眼看清</li>
+                                <li>碳排圖層：每一度購電即時換算碳排（kgCO₂e），產能、電費、減碳同一個畫面管理</li>
+                            </ul>
+                            <details class="lab2__more">
+                                <summary>更多</summary>
+                                <ul>
+                                    <li>情境模擬：雲層遮蔽、機台故障，警示、事件紀錄與能源趨勢同步反應</li>
+                                    <li>產線擴充：新增機台，3D 廠區自動排位</li>
+                                    <li>下一步：透過 IoT Gateway 串接 CNC 控制器、智慧電錶、太陽能逆變器與環境感測，與真實產線同步（目前為展示畫面、模擬資料）</li>
+                                </ul>
+                            </details>
+                        </div>
+                    </div>
+                    <div class="lab2__work" id="work-4" role="tabpanel" aria-label="國貿實戰學院" hidden>
+                        <div class="lab2__work-head">
+                            <h3>國貿實戰學院｜貿易 × 零售實驗室 <span class="lab2__kind lab2__kind--joint">師生共製</span></h3>
+                            <p class="lab2__work-tagline">國貿課最難教的不是公式，是「現場」：從展場出發，把一筆生意做完整</p>
+                        </div>
+                        <figure class="lab2__work-video lab2__mp4">
+                            <video controls playsinline preload="none" poster="assets/img/trade-academy-poster.jpg" aria-label="國貿實戰學院宣傳影片">
+                                <source src="assets/video/trade-academy-promo.mp4" type="video/mp4">
+                            </video>
+                        </figure>
+                        <div class="lab2__work-body">
+                            <p>學生沒逛過展場、沒顧過店，怎麼學國貿？我們把一筆生意拆成四個可以動手試錯的模擬器：在展場找到買家、到巷口商店看懂顧客、把貨裝進貨櫃、最後談下報價與交期。每一步都能改一次、再比一次。</p>
+                            <a href="https://nutcelvischen-jpg.github.io/trade-retail-lab/" target="_blank" rel="noopener" class="lab2__demo">🎓 進入國貿實戰學院 ↗</a>
+                            <ul>
+                                <li><a href="https://nutcelvischen-jpg.github.io/trade-retail-lab/expo/" target="_blank" rel="noopener">展場人流 Expo Flow</a>：親手擺攤位、模擬人潮，比較四種配置</li>
+                                <li><a href="https://nutcelvischen-jpg.github.io/trade-retail-lab/corner/" target="_blank" rel="noopener">巷口便利商店 Corner Flow</a>：調整貨架與設備，看顧客怎麼走</li>
+                                <li>裝箱模擬與接單後的商務談判：估算貨櫃容量，處理 MOQ、殺價與交期</li>
+                                <li><a href="https://nutcelvischen-jpg.github.io/trade-retail-lab/guide.html" target="_blank" rel="noopener">學習地圖與教學影片</a>：老師可直接排課，學生也能自學</li>
+                            </ul>
+                            <details class="lab2__more">
+                                <summary>更多</summary>
+                                <ul>
+                                    <li>學生動手做：擺桌子、移攤位，立刻看到人流怎麼走</li>
+                                    <li>教師有依據：同條件比較，權重可調，評分證據可匯出</li>
+                                    <li>產業先推演：佈展之前，先在沙盤上演練動線</li>
+                                </ul>
+                            </details>
+                        </div>
+                    </div>
+                    <div class="lab2__work" id="work-5" role="tabpanel" aria-label="職涯導航" hidden>
+                        <div class="lab2__work-head">
+                            <h3>國貿與商管 AI 職涯實證導航 <span class="lab2__kind lab2__kind--teacher">老師自研</span></h3>
+                            <p class="lab2__work-tagline">用數據看 AI 技能值多少薪水</p>
+                        </div>
+                        <a class="lab2__work-video lab2__site" href="https://nutc-ib-ai-jobs.netlify.app/" target="_blank" rel="noopener">
+                            <span class="lab2__site-num">5,286</span>
+                            <span class="lab2__site-sub">筆 104 人力銀行國貿與商管職缺</span>
+                            <span class="lab2__site-btn">開啟互動網站 ↗</span>
+                        </a>
+                        <div class="lab2__work-body">
+                            <p>以 104 人力銀行國貿與商管職缺做計量研究，看 AI 技能對薪資與職涯的實際影響。</p>
+                            <ul>
+                                <li>AI 相關 2,607 筆、非 AI 2,679 筆職缺比較</li>
+                                <li>AI 技能對起薪、高薪面議機會與資深薪資天花板的影響</li>
+                                <li>地區與產業薪資溢價分析、技能自評與薪資試算工具</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="lab2__work" id="work-6" role="tabpanel" aria-label="TradeDNA" hidden>
+                        <div class="lab2__work-head">
+                            <h3>TradeDNA｜AI 商品上架輔助瀏覽器外掛 <span class="lab2__kind lab2__kind--student">學生作品</span></h3>
+                            <p class="lab2__work-tagline">AI 懂市場，TradeDNA 讓 AI 懂你們公司。</p>
+                        </div>
+                        <figure class="ib-video lab2__work-video">
+                            <button type="button" class="ib-video__frame" data-yt="pN4dC92lQnE" aria-label="播放：TradeDNA 介紹影片">
+                                <img src="https://i.ytimg.com/vi/pN4dC92lQnE/hqdefault.jpg" alt="" loading="lazy">
+                                <span class="ib-video__play" aria-hidden="true"></span>
+                            </button>
+                        </figure>
+                        <div class="lab2__work-body">
+                            <p>TradeDNA 是一款 Chrome 側欄外掛，協助跨境電商賣家準備 Alibaba 商品上架。資料沒寫的規格一律留白不編造，價格與規格比較以公開算式計算，最後由人決定採用哪些 AI 建議。</p>
+                            <ul>
+                                <li>匯入 Excel 與實拍照，自動對齊欄位</li>
+                                <li>生成中英雙語標題、賣點與 SEO 關鍵字，未知規格留白待確認</li>
+                                <li>以原圖生成白底主圖、應用情境圖與創意展示圖</li>
+                            </ul>
+                            <details class="lab2__more">
+                                <summary>更多功能與英文介紹</summary>
+                                <ul>
+                                    <li>瀏覽 Alibaba 時自動採集競品，勾選最多 8 筆逐項比對</li>
+                                    <li>商業儀表板：大盤均價、價格區間、規格缺漏警示與優先改善建議</li>
+                                </ul>
+                                <p class="lab2__work-en" lang="en">TradeDNA is a Chrome side-panel extension that helps cross-border sellers prepare Alibaba listings. It turns spreadsheets and product photos into bilingual product copy and scene images, collects competitor listings while you browse, and compares them with transparent rules. Unknown specs are left blank instead of invented, and every AI suggestion is reviewed by a person before use.</p>
+                            </details>
+                        </div>
+                    </div>
+                    <div class="lab2__work" id="work-7" role="tabpanel" aria-label="址南針">
+                        <div class="lab2__work-head">
+                            <h3>址南針 SiteCompass｜店面選址與門牌履歷風險評估 <span class="lab2__kind lab2__kind--student">學生作品</span></h3>
+                            <p class="lab2__work-tagline">簽約前，先看這個門牌換過幾家。</p>
+                            <p class="lab2__award">🏆 2026 InnoServe 資訊應用服務創新競賽・商業治理 AI 創新組 <strong>全國第一名</strong></p>
+                        </div>
+                        <figure class="ib-video lab2__work-video">
+                            <button type="button" class="ib-video__frame" data-yt="sJwQNQAaYw0" aria-label="播放：址南針 SiteCompass 介紹影片">
+                                <img src="https://i.ytimg.com/vi/sJwQNQAaYw0/hqdefault.jpg" alt="" loading="lazy">
+                                <span class="ib-video__play" aria-hidden="true"></span>
+                            </button>
+                        </figure>
+                        <div class="lab2__work-body">
+                            <p>給開店創業者的選址工具。串聯經濟部商工登記 270 萬筆設立、遷址與歇業紀錄（2013–2026），建立 288 萬筆「門牌履歷」，再比對財政部稅籍與內政部人口、實價登錄租金，把「房東不會說、鄰居記不清」的倒店紀錄攤在陽光下。</p>
+                            <ul>
+                                <li>一句話選址：輸入想開什麼店、在哪一帶、預算多少，推薦路段並標出近兩年釋出的空店面</li>
+                                <li>3D「招牌地層」：一根柱子是一個門牌，一層是一家店，顏色區分營業中、已歇業、已遷出</li>
+                                <li>真實營運查核：交叉比對商業登記與統一發票，過濾只掛名的幽靈店面</li>
+                            </ul>
+                            <details class="lab2__more">
+                                <summary>更多功能與英文介紹</summary>
+                                <ul>
+                                    <li>三年倒店風險模型：以 11.3 萬家新開店回測，最穩定組倒店率 6%、最危險組 36%</li>
+                                    <li>AI 簽約前評估書：報告中每個數字都必須附出處，沒有佐證就退回重寫</li>
+                                </ul>
+                                <p class="lab2__work-en" lang="en">SiteCompass helps would-be shop owners check a storefront before signing a lease. It links 2.7 million company registration records (2013–2026) into 2.88 million address histories, cross-checks tax and invoice data, visualizes each street's store turnover in 3D, predicts three-year closure risk, and drafts a pre-lease report in which every number must cite its government source.</p>
+                            </details>
+                        </div>
+                    </div>
+                    <div class="lab2__works-nav">
+                        <button type="button" class="lab2__arrow" data-dir="-1" aria-label="上一個作品">‹</button>
+                        <span class="lab2__count">1 / 11</span>
+                        <button type="button" class="lab2__arrow" data-dir="1" aria-label="下一個作品">›</button>
+                    </div>
+                </div>
+
+                <div class="lab2__foot">
+                    <p>✨ <strong>招生中：</strong>歡迎對 AI Agent 應用、商業自動化與創新創業有熱忱的同學加入。<strong>參與競賽 2 次＋產出作品＝完成專題</strong>，一起把點子燒成落地產品！</p>
+                    <div class="lab2__actions">
+                        <a href="assets/img/icma_poster_editorial_light.png" target="_blank" class="lab2__poster">
+                            <img src="assets/img/icma_poster_thumb.jpg" alt="" loading="lazy">
+                            <span>查看實驗室架構海報 ↗</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--===== IB DEPARTMENT =====-->
+        <section class="section bd-grid" id="ib-dept">
+            <h2 class="section-title">認識國貿系<small>Department Promo &amp; Student Life</small></h2>
+            <p class="ib-intro">國貿系日常：<strong>讓世界準時開派對</strong>。看看我們的學生與系上日常 👇</p>
+            <div class="ib-cards">
+                <a class="ib-card" href="https://www.youtube.com/shorts/96tke2SzB04" target="_blank" rel="noopener" aria-label="在 YouTube 觀看：線上帶貨篇">
+                    <span class="ib-card__thumb"><img src="https://i.ytimg.com/vi/96tke2SzB04/hqdefault.jpg" alt="" loading="lazy"><span class="ib-card__play" aria-hidden="true">▶</span><span class="ib-card__new">NEW</span></span>
+                    <span class="ib-card__title">線上帶貨篇</span>
+                    <span class="ib-card__tag">招生 · Shorts</span>
+                </a>
+                <a class="ib-card" href="https://www.youtube.com/shorts/leMVEIICi2U" target="_blank" rel="noopener" aria-label="在 YouTube 觀看：早安圖篇">
+                    <span class="ib-card__thumb"><img src="https://i.ytimg.com/vi/leMVEIICi2U/hqdefault.jpg" alt="" loading="lazy"><span class="ib-card__play" aria-hidden="true">▶</span><span class="ib-card__new">NEW</span></span>
+                    <span class="ib-card__title">早安圖篇</span>
+                    <span class="ib-card__tag">招生 · Shorts</span>
+                </a>
+                <a class="ib-card" href="https://www.youtube.com/shorts/LWU22cAmj6g" target="_blank" rel="noopener" aria-label="在 YouTube 觀看：Trick or Trade">
+                    <span class="ib-card__thumb"><img src="https://i.ytimg.com/vi/LWU22cAmj6g/hqdefault.jpg" alt="" loading="lazy"><span class="ib-card__play" aria-hidden="true">▶</span></span>
+                    <span class="ib-card__title">Trick or Trade</span>
+                    <span class="ib-card__tag">Shorts</span>
+                </a>
+                <a class="ib-card" href="https://www.youtube.com/shorts/Pq4y24RGKeI" target="_blank" rel="noopener" aria-label="在 YouTube 觀看：Bear Express">
+                    <span class="ib-card__thumb"><img src="https://i.ytimg.com/vi/Pq4y24RGKeI/hqdefault.jpg" alt="" loading="lazy"><span class="ib-card__play" aria-hidden="true">▶</span></span>
+                    <span class="ib-card__title">Bear Express</span>
+                    <span class="ib-card__tag">Shorts</span>
+                </a>
+                <a class="ib-card" href="https://www.youtube.com/watch?v=sRVzSIE86Bg" target="_blank" rel="noopener" aria-label="在 YouTube 觀看：Everyone Here">
+                    <span class="ib-card__thumb"><img src="https://i.ytimg.com/vi/sRVzSIE86Bg/hqdefault.jpg" alt="" loading="lazy"><span class="ib-card__play" aria-hidden="true">▶</span></span>
+                    <span class="ib-card__title">Everyone Here</span>
+                    <span class="ib-card__tag">影片</span>
+                </a>
+                <a class="ib-card" href="https://www.youtube.com/watch?v=rNYd3WHBNlw" target="_blank" rel="noopener" aria-label="在 YouTube 觀看：Magic Dance">
+                    <span class="ib-card__thumb"><img src="https://i.ytimg.com/vi/rNYd3WHBNlw/hqdefault.jpg" alt="" loading="lazy"><span class="ib-card__play" aria-hidden="true">▶</span></span>
+                    <span class="ib-card__title">Magic Dance</span>
+                    <span class="ib-card__tag">影片</span>
+                </a>
+            </div>
+            <div class="ib-more">
+                <a href="https://www.youtube.com/watch?v=sRVzSIE86Bg&list=PLBR_28ObLe1M" target="_blank" rel="noopener" class="home__button home__button--red">▶ 看完整播放清單</a>
+            </div>
+        </section>
+
+        <!--===== BUSINESS =====-->
+        <section class="section bd-grid biz" id="business">
+            <h2 class="section-title">企業 AI 導入夥伴<small>Industry Collaboration</small></h2>
+
+            <div class="biz__hook">
+                <p class="biz__lead">不只教你用 AI，陪你把 AI 用進流程裡。</p>
+                <p class="biz__q">你的公司是不是也這樣？</p>
+                <ul class="biz__pains">
+                    <li>客戶詢盤、報價、回信，每天重複做到下班</li>
+                    <li>想導入 AI，又怕客戶資料、報價外流到雲端</li>
+                    <li>報表散在好幾個 Excel，老闆要數字要等好幾天</li>
+                    <li>品牌客戶要求碳盤查、碳足跡，不知道從哪開始</li>
+                    <li>員工會用 ChatGPT 聊天，但不會用在真正的工作上</li>
+                </ul>
+                <p class="biz__answer">勾到任何一項，我們都能幫上忙。懂電商、供應鏈與碳管理，也會做 AI，而且真的在企業導入過。</p>
+            </div>
+
+            <div class="biz__grid">
+                <div class="biz__card">
+                    <span class="biz__icon" aria-hidden="true">🎓</span>
+                    <h3>AI 教育訓練</h3>
+                    <p>從主管到第一線的客製化 AI 實務課程，可結合 iPAS AI 應用規劃師、淨零碳管理師培訓。</p>
+                    <span class="biz__proof">✓ 勞動部產投計畫、科工館、大專院校系列培訓</span>
+                </div>
+                <div class="biz__card">
+                    <span class="biz__icon" aria-hidden="true">🔒</span>
+                    <h3>地端 AI 體驗與導入</h3>
+                    <p>資料不出公司也能用 AI：在你的電腦或伺服器建置本地模型，客戶資料、報價、個資都留在公司裡。</p>
+                    <span class="biz__proof">✓ StayPass 宅護照：實測 100 本護照，欄位正確率 98%</span>
+                </div>
+                <div class="biz__card">
+                    <span class="biz__icon" aria-hidden="true">🤖</span>
+                    <h3>AI Agent 與自動化工作流</h3>
+                    <p>把報價、詢盤回覆、報表、商品上架交給 Agent 與 n8n／Make 工作流，24 小時自動跑。</p>
+                    <span class="biz__proof">✓ 工研院 AI 雙軌轉型、海峰機械跨境電商 AI 行銷</span>
+                </div>
+                <div class="biz__card">
+                    <span class="biz__icon" aria-hidden="true">📊</span>
+                    <h3>客製軟體與決策儀表板</h3>
+                    <p>MRP 排程、供應鏈可視化、校務與營運分析，把分散的數據變成老闆一眼看懂的儀表板。</p>
+                    <span class="biz__proof">✓ 台灣康寧 MRP 與 E2E 可視化、HelloIR</span>
+                </div>
+                <div class="biz__card">
+                    <span class="biz__icon" aria-hidden="true">🌱</span>
+                    <h3>淨零碳盤查輔導</h3>
+                    <p>ISO 14064-1 主任查證員親自輔導，從盤查邊界、排放量化到減碳路徑，並可搭配自研碳盤查軟體。</p>
+                    <span class="biz__proof">✓ 工研院 × 世聚、寶暉碳盤查服務、「你說的算」軟體</span>
+                </div>
+            </div>
+
+            <ol class="biz__steps" aria-label="合作流程"><li><span>1</span>免費諮詢</li><li><span>2</span>找一個痛點小規模試行</li><li><span>3</span>正式導入</li><li><span>4</span>教育訓練與交接</li></ol>
+
+            <div class="biz__cta">
+                <div>
+                    <strong>🎁 免費諮詢 30 分鐘</strong>
+                    <span>告訴我們一個最困擾的流程，我們幫你判斷 AI 能不能解、怎麼解。可透過學校產學合作機制辦理。</span>
+                </div>
+            </div>
+            <p class="biz__partners">合作過的夥伴：台灣康寧 · 工研院 · 快思 CRIS · 海峰機械 · 哈伯精密 · 世聚 · 寶暉 · 丞桀</p>
+        </section>
+
+        <!--===== PORTFOLIO =====-->
+        <section class="portfolio section" id="portfolio">
+            <h2 class="section-title">學術與專業成果<small>Portfolio</small></h2>
+
+            <div class="portfolio__container bd-grid">
+                <a href="publications.html" class="pf-card pf-card--c1">
+                    <div class="pf-card__art">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5V5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M8 7h7M8 11h5"/></svg>
+                    </div>
+                    <div class="pf-card__body">
+                        <h3 class="pf-card__title">著作論文<small>Publications & Services</small></h3>
+                        <p class="pf-card__sub">SCI/SSCI 期刊著作與學術服務</p>
+                        <span class="pf-card__more">View more <span aria-hidden="true">→</span></span>
+                    </div>
+                </a>
+                <a href="talks.html" class="pf-card pf-card--c2">
+                    <div class="pf-card__art">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3M8 21h8"/></svg>
+                    </div>
+                    <div class="pf-card__body">
+                        <h3 class="pf-card__title">演講與講座<small>Talks & Seminars</small></h3>
+                        <p class="pf-card__sub">AI應用、iPAS培訓、勞動部與科工館演講</p>
+                        <span class="pf-card__more">View more <span aria-hidden="true">→</span></span>
+                    </div>
+                </a>
+                <a href="projects.html" class="pf-card pf-card--c3">
+                    <div class="pf-card__art">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></svg>
+                    </div>
+                    <div class="pf-card__body">
+                        <h3 class="pf-card__title">研究與產學專案<small>Research & Industry Projects</small></h3>
+                        <p class="pf-card__sub">NSTC & Corporate Partnerships (2021 - 2026)</p>
+                        <span class="pf-card__more">View more <span aria-hidden="true">→</span></span>
+                    </div>
+                </a>
+                <a href="awards.html" class="pf-card pf-card--c4">
+                    <div class="pf-card__art">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 6H5a3 3 0 0 0 3 4M16 6h3a3 3 0 0 1-3 4M12 13v4M8 21h8M10 17h4"/></svg>
+                    </div>
+                    <div class="pf-card__body">
+                        <h3 class="pf-card__title">榮譽獲獎<small>Awards & Honors</small></h3>
+                        <p class="pf-card__sub">National Champions & Mentorship</p>
+                        <span class="pf-card__more">View more <span aria-hidden="true">→</span></span>
+                    </div>
+                </a>
+                <a href="teaching.html" class="pf-card pf-card--c5">
+                    <div class="pf-card__art">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9l5 3-5 3z"/></svg>
+                    </div>
+                    <div class="pf-card__body">
+                        <h3 class="pf-card__title">教學資源<small>Teaching Materials</small></h3>
+                        <p class="pf-card__sub">Syllabi &amp; Teaching Materials</p>
+                        <span class="pf-card__more">View more <span aria-hidden="true">→</span></span>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!--===== FOOTER =====-->
+    <footer class="footer section">
+        <div class="footer__container bd-grid">
+            <div class="footer__data">
+                <h2 class="footer__title">Dr. Chun-Chih Chen (陳俊智 博士)</h2>
+            </div>
+
+            <div class="footer__data">
+                <h2 class="footer__title">網站導覽</h2>
+                <ul>
+                    <li><a href="#home" class="footer__link">首頁</a></li>
+                    <li><a href="publications.html" class="footer__link">著作論文</a></li>
+                    <li><a href="projects.html" class="footer__link">產學專案</a></li>
+                    <li><a href="awards.html" class="footer__link">榮譽獲獎</a></li>
+                    <li><a href="analytics.html" class="footer__link">數據分析</a></li>
+                </ul>
+            </div>
+        </div>
+        <p class="footer__copy">&copy; 2026 Chen. All rights reserved.</p>
+    </footer>
+
+    <!--===== SCROLL REVEAL =====-->
+    <script src="https://unpkg.com/scrollreveal"></script>
+
+    <!--===== MAIN JS =====-->
+    <script src="assets/js/main.js?v=10.9"></script>
+
+</body>
+
+</html>
